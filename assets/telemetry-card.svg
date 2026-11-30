@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .frame { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .label { fill: #8b949e; font-size: 9px; font-weight: 600; letter-spacing: .8px; }
+    .metric { fill: #38bdf8; font-size: 20px; font-weight: 700; }
+    .heading { fill: #39d353; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+    .language { fill: #c9d1d9; font-size: 9px; font-weight: 600; }
+    .bar-base { fill: #21262d; }
+    .status-key { fill: #8b949e; font-size: 9px; font-weight: 700; letter-spacing: .7px; }
+    .status-value { fill: #c9d1d9; font-size: 10px; font-weight: 600; }
+    .status-accent { fill: #38bdf8; }
+
+    .bar-0 { transform: scaleX(0); transform-origin: left center; animation: grow-0 1.1s cubic-bezier(.2,.8,.2,1) 0s forwards; }
+    @keyframes grow-0 { to { transform: scaleX(1); } }
+
+
+    .bar-1 { transform: scaleX(0); transform-origin: left center; animation: grow-1 1.1s cubic-bezier(.2,.8,.2,1) 0.12s forwards; }
+    @keyframes grow-1 { to { transform: scaleX(1); } }
+
+
+    .bar-2 { transform: scaleX(0); transform-origin: left center; animation: grow-2 1.1s cubic-bezier(.2,.8,.2,1) 0.24s forwards; }
+    @keyframes grow-2 { to { transform: scaleX(1); } }
+
+
+    .bar-3 { transform: scaleX(0); transform-origin: left center; animation: grow-3 1.1s cubic-bezier(.2,.8,.2,1) 0.36s forwards; }
+    @keyframes grow-3 { to { transform: scaleX(1); } }
+
+
+    .bar-4 { transform: scaleX(0); transform-origin: left center; animation: grow-4 1.1s cubic-bezier(.2,.8,.2,1) 0.48s forwards; }
+    @keyframes grow-4 { to { transform: scaleX(1); } }
+
+  </style>
+  <rect class="frame" x=".5" y=".5" width="959" height="275" rx="14" />
+  <text class="heading" x="28" y="32">ADRIANHHALIM // PUBLIC REPOSITORY TELEMETRY</text>
+  <line x1="28" y1="43" x2="599" y2="43" stroke="#30363d" />
+  <text class="label" x="28" y="62">YEAR COMMITS</text>
+      <text class="metric" x="28" y="91">356</text>
+<text class="label" x="171" y="62">TOTAL STARS</text>
+      <text class="metric" x="171" y="91">0</text>
+<text class="label" x="314" y="62">PULL REQUESTS</text>
+      <text class="metric" x="314" y="91">150</text>
+<text class="label" x="457" y="62">ACTIVE REPOS</text>
+      <text class="metric" x="457" y="91">10</text>
+  <text class="label" x="28" y="119">TOP LANGUAGES // REPOSITORY SIZE</text>
+  <text class="language" x="28" y="147">Jupyter Notebook</text>
+        <rect class="bar-base" x="146" y="137" width="214" height="9" rx="4.5" />
+        <rect class="bar bar-0" x="146" y="137" width="210" height="9" rx="4.5" fill="#DA5B0B" />
+<text class="language" x="28" y="171">PHP</text>
+        <rect class="bar-base" x="146" y="161" width="214" height="9" rx="4.5" />
+        <rect class="bar bar-1" x="146" y="161" width="58" height="9" rx="4.5" fill="#4F5D95" />
+<text class="language" x="28" y="195">JavaScript</text>
+        <rect class="bar-base" x="146" y="185" width="214" height="9" rx="4.5" />
+        <rect class="bar bar-2" x="146" y="185" width="54" height="9" rx="4.5" fill="#f1e05a" />
+<text class="language" x="28" y="219">TypeScript</text>
+        <rect class="bar-base" x="146" y="209" width="214" height="9" rx="4.5" />
+        <rect class="bar bar-3" x="146" y="209" width="39" height="9" rx="4.5" fill="#3178c6" />
+<text class="language" x="28" y="243">Python</text>
+        <rect class="bar-base" x="146" y="233" width="214" height="9" rx="4.5" />
+        <rect class="bar bar-4" x="146" y="233" width="20" height="9" rx="4.5" fill="#3572A5" />
+  <line x1="615" y1="24" x2="615" y2="252" stroke="#30363d" />
+  <text class="heading" x="634" y="34">SYSTEM STATUS</text>
+  <circle cx="934" cy="30" r="4" fill="#39d353" />
+  <text class="status-key" x="634" y="76">ROLE</text>
+  <text class="status-value status-accent" x="714" y="76">Full-Stack &amp; Enterprise AI Engineer</text>
+  <text class="status-key" x="634" y="117">STACK</text>
+  <text class="status-value" x="714" y="117">Rails / Vue 3 / Node.js / Flutter / Python</text>
+  <text class="status-key" x="634" y="158">FOCUS</text>
+  <text class="status-value" x="714" y="158">Banking CTI / n8n LLM/RAG / Edge IoT</text>
+  <text class="status-key" x="634" y="199">UPTIME</text>
+  <text class="status-value status-accent" x="714" y="199">3+ YRS</text>
+  <text class="label" x="634" y="239">DATA SOURCE: GITHUB GRAPHQL</text>
+</svg>
