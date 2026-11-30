@@ -191,7 +191,7 @@ function generateSVG(calendar) {
   const maxGridWidth = 53 * STEP - GAP;
   const gridX = Math.floor((SVG_WIDTH - maxGridWidth) / 2);
   const gridY = GRID_Y;
-  const activeCellKeys = new Set(targets.map(({ colIdx, rowIdx }) => `${colIdx}:${rowIdx}`));
+  const targetIndexByKey = new Map(targets.map((target, index) => [`${target.colIdx}:${target.rowIdx}`, index]));
   const eliteTargets = targets
     .filter((target) => target.contributionLevel === "FOURTH_QUARTILE")
     .slice(0, 5);
@@ -201,15 +201,17 @@ function generateSVG(calendar) {
   weeks.forEach((week, colIdx) => week.contributionDays.forEach((day, rowIdx) => {
     const x = gridX + colIdx * STEP;
     const y = gridY + rowIdx * STEP;
-    cellSVG += `<rect x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2" fill="${COLORS[day.contributionLevel] || COLORS.NONE}" />\n`;
     const key = `${colIdx}:${rowIdx}`;
-    if (activeCellKeys.has(key)) {
-      const targetIndex = targets.findIndex((target) => target.colIdx === colIdx && target.rowIdx === rowIdx);
+    const targetIndex = targetIndexByKey.get(key);
+    const targetClass = targetIndex !== undefined ? ` class="target-${targetIndex}"` : "";
+    cellSVG += `<rect${targetClass} x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2" fill="${COLORS[day.contributionLevel] || COLORS.NONE}" />\n`;
+    if (targetIndex !== undefined) {
       cellSVG += `<rect class="destroy-${targetIndex}" x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2" fill="${PALETTE.white}" />\n`;
       cellSVG += `<rect class="crater-${targetIndex}" x="${x}" y="${y}" width="${CELL}" height="${CELL}" rx="2" fill="#161b22" />\n`;
-      const shards = [[-8, -8], [8, -8], [-8, 8], [8, 8]];
+      const shards = [[-12, -12], [12, -12], [-12, 12], [12, 12]];
       shards.forEach(([dx, dy], shardIndex) => {
-        cellSVG += `<rect class="shard-${targetIndex}-${shardIndex}" x="${x + 4}" y="${y + 4}" width="3" height="3" fill="${shardIndex % 2 ? PALETTE.cyan : PALETTE.white}" />\n`;
+        const shardColor = shardIndex % 2 ? PALETTE.white : (COLORS[day.contributionLevel] || PALETTE.green);
+        cellSVG += `<rect class="shard-${targetIndex}-${shardIndex}" x="${x + 3.5}" y="${y + 3.5}" width="4" height="4" fill="${shardColor}" />\n`;
       });
     }
   }));
@@ -221,10 +223,21 @@ function generateSVG(calendar) {
   let weaponSVG = "";
   let enemySVG = "";
   let shieldSVG = "";
+  let clearSVG = "";
   let muzzleKeyframes = "0%, 100% { opacity: 0; transform: scale(.3); }\n";
   let recoilKeyframes = "0%, 100% { transform: translateY(0); }\n";
   let shipKeyframes = `0% { transform: translateX(${gridX + targets[0].colIdx * STEP + CELL / 2}px); }\n`;
   let scoreTotal = 0;
+  const firstHitAt = interval * 0.26
+    + Math.max(0.12, (SHIP_Y - 15 - (gridY + targets[0].rowIdx * STEP + CELL / 2)) / 390);
+  clearSVG += `<text class="clear-initial" x="970" y="319" text-anchor="end">00/${targets.length}</text>\n`;
+  animationCSS += `
+    .clear-initial { animation: clear-initial ${CYCLE_SECONDS}s steps(1, end) infinite; opacity: 1; }
+    @keyframes clear-initial {
+      0%, ${percent(firstHitAt)} { opacity: 1; }
+      ${percent(firstHitAt + 0.01)}, 100% { opacity: 0; }
+    }
+  `;
 
   targets.forEach((target, index) => {
     const x = gridX + target.colIdx * STEP + CELL / 2;
@@ -265,6 +278,12 @@ function generateSVG(calendar) {
         ${percent(hitAt + 0.035)} { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-${index} { animation: target-${index} ${CYCLE_SECONDS}s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-${index} {
+        0%, ${percent(hitAt)} { opacity: 1; }
+        ${percent(hitAt + 0.05)}, ${percent(CYCLE_SECONDS - 0.1)} { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-${index} { animation: crater-${index} ${CYCLE_SECONDS}s linear infinite; opacity: 0; }
       @keyframes crater-${index} {
         0%, ${percent(hitAt)} { opacity: 0; }
@@ -272,7 +291,7 @@ function generateSVG(calendar) {
         100% { opacity: 0; }
       }
     `;
-    [[-8, -8], [8, -8], [-8, 8], [8, 8]].forEach(([dx, dy], shardIndex) => {
+    [[-12, -12], [12, -12], [-12, 12], [12, 12]].forEach(([dx, dy], shardIndex) => {
       const shardFlight = `translate(${dx}px, ${dy}px)`;
       animationCSS += `
         .shard-${index}-${shardIndex} { animation: shard-${index}-${shardIndex} ${CYCLE_SECONDS}s ease-out infinite; opacity: 0; }
@@ -326,6 +345,20 @@ function generateSVG(calendar) {
         0%, ${percent(index === 0 ? 0 : (index - 1) * interval + interval * 0.26)} { opacity: 0; }
         ${percent(index * interval + interval * 0.26)}, ${percent(Math.min((index + 1) * interval + interval * 0.26, CYCLE_SECONDS - 0.01))} { opacity: 1; }
         ${percent(Math.min((index + 1) * interval + interval * 0.26 + 0.01, CYCLE_SECONDS))}, 100% { opacity: 0; }
+      }
+    `;
+    const nextTarget = targets[index + 1];
+    const nextHitAt = nextTarget
+      ? (index + 1) * interval + interval * 0.26
+        + Math.max(0.12, (SHIP_Y - 15 - (gridY + nextTarget.rowIdx * STEP + CELL / 2)) / 390)
+      : CYCLE_SECONDS - 0.01;
+    clearSVG += `<text class="clear-frame-${index}" x="970" y="319" text-anchor="end">${String(index + 1).padStart(2, "0")}/${targets.length}</text>\n`;
+    animationCSS += `
+      .clear-frame-${index} { animation: clear-frame-${index} ${CYCLE_SECONDS}s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-${index} {
+        0%, ${percent(hitAt)} { opacity: 0; }
+        ${percent(hitAt + 0.01)}, ${percent(nextHitAt)} { opacity: 1; }
+        ${percent(Math.min(nextHitAt + 0.01, CYCLE_SECONDS))}, 100% { opacity: 0; }
       }
     `;
     const weaponText = isTwin ? "TWIN PLASMA" : "LASER";
@@ -432,6 +465,7 @@ function generateSVG(calendar) {
     @keyframes flame { from { transform: scaleY(.55); opacity: .65; } to { transform: scaleY(1.15); opacity: 1; } }
     .score-label { fill: #8b949e; font-size: 9px; letter-spacing: 1px; }
     [class^="score-frame-"] { fill: #39d353; font-size: 14px; font-weight: 700; }
+    [class^="clear-"] { fill: #39d353; font-size: 9px; font-weight: 700; letter-spacing: .5px; }
     [class^="popup-"] { fill: #ffffff; font-size: 8px; font-weight: 800; filter: drop-shadow(0 0 3px #a855f7); }
     .muzzle { animation: muzzle ${CYCLE_SECONDS}s steps(1, end) infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes muzzle { ${muzzleKeyframes} }
@@ -474,7 +508,8 @@ function generateSVG(calendar) {
     <text class="muted small" x="260" y="319">COMMIT STREAK <tspan class="green">${streak}D</tspan></text>
     <text class="muted small" x="527" y="319">ENERGY</text>
     ${energySegments}
-    <text class="muted small" x="970" y="319" text-anchor="end">SYNCED VIA GITHUB ACTIONS</text>
+    <text class="muted small" x="842" y="319">DESTROYED</text>
+    <g>${clearSVG}</g>
     <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS ${totalCommits} // LONGEST STREAK ${longestStreak}D</text>
   </g>
 </svg>`.replace(/[ \t]+$/gm, "");

@@ -179,6 +179,7 @@
     @keyframes flame { from { transform: scaleY(.55); opacity: .65; } to { transform: scaleY(1.15); opacity: 1; } }
     .score-label { fill: #8b949e; font-size: 9px; letter-spacing: 1px; }
     [class^="score-frame-"] { fill: #39d353; font-size: 14px; font-weight: 700; }
+    [class^="clear-"] { fill: #39d353; font-size: 9px; font-weight: 700; letter-spacing: .5px; }
     [class^="popup-"] { fill: #ffffff; font-size: 8px; font-weight: 800; filter: drop-shadow(0 0 3px #a855f7); }
     .muzzle { animation: muzzle 32s steps(1, end) infinite; transform-box: fill-box; transform-origin: center; }
     @keyframes muzzle { 0%, 100% { opacity: 0; transform: scale(.3); }
@@ -280,6 +281,12 @@
       97.938% { opacity: 0; transform: scale(.3); }
      }
 
+    .clear-initial { animation: clear-initial 32s steps(1, end) infinite; opacity: 1; }
+    @keyframes clear-initial {
+      0%, 1.914% { opacity: 1; }
+      1.946%, 100% { opacity: 0; }
+    }
+
       .bolt-0 { animation: bolt-0 32s linear infinite; opacity: 0; }
       @keyframes bolt-0 {
         0%, 0.813% { opacity: 0; transform: translateY(0); }
@@ -294,6 +301,12 @@
         2.024% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-0 { animation: target-0 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-0 {
+        0%, 1.914% { opacity: 1; }
+        2.071%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-0 { animation: crater-0 32s linear infinite; opacity: 0; }
       @keyframes crater-0 {
         0%, 1.914% { opacity: 0; }
@@ -304,33 +317,33 @@
         .shard-0-0 { animation: shard-0-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-0 {
           0%, 1.914% { opacity: 0; transform: translate(0, 0); }
-          2.039% { opacity: 1; transform: translate(-8px, -8px); }
-          2.914% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          2.039% { opacity: 1; transform: translate(-12px, -12px); }
+          2.914% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-0-1 { animation: shard-0-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-1 {
           0%, 1.914% { opacity: 0; transform: translate(0, 0); }
-          2.039% { opacity: 1; transform: translate(8px, -8px); }
-          2.914% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          2.039% { opacity: 1; transform: translate(12px, -12px); }
+          2.914% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-0-2 { animation: shard-0-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-2 {
           0%, 1.914% { opacity: 0; transform: translate(0, 0); }
-          2.039% { opacity: 1; transform: translate(-8px, 8px); }
-          2.914% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          2.039% { opacity: 1; transform: translate(-12px, 12px); }
+          2.914% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-0-3 { animation: shard-0-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-3 {
           0%, 1.914% { opacity: 0; transform: translate(0, 0); }
-          2.039% { opacity: 1; transform: translate(8px, 8px); }
-          2.914% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          2.039% { opacity: 1; transform: translate(12px, 12px); }
+          2.914% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-0 { animation: impact-0 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -346,6 +359,13 @@
         0%, 0.000% { opacity: 0; }
         0.813%, 3.938% { opacity: 1; }
         3.969%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-0 { animation: clear-frame-0 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-0 {
+        0%, 1.914% { opacity: 0; }
+        1.946%, 4.526% { opacity: 1; }
+        4.558%, 100% { opacity: 0; }
       }
 
       .weapon-frame-0 { animation: weapon-frame-0 32s steps(1, end) infinite; opacity: 0; }
@@ -369,6 +389,12 @@
         4.636% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-1 { animation: target-1 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-1 {
+        0%, 4.526% { opacity: 1; }
+        4.683%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-1 { animation: crater-1 32s linear infinite; opacity: 0; }
       @keyframes crater-1 {
         0%, 4.526% { opacity: 0; }
@@ -379,33 +405,33 @@
         .shard-1-0 { animation: shard-1-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-1-0 {
           0%, 4.526% { opacity: 0; transform: translate(0, 0); }
-          4.651% { opacity: 1; transform: translate(-8px, -8px); }
-          5.526% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          4.651% { opacity: 1; transform: translate(-12px, -12px); }
+          5.526% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-1-1 { animation: shard-1-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-1-1 {
           0%, 4.526% { opacity: 0; transform: translate(0, 0); }
-          4.651% { opacity: 1; transform: translate(8px, -8px); }
-          5.526% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          4.651% { opacity: 1; transform: translate(12px, -12px); }
+          5.526% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-1-2 { animation: shard-1-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-1-2 {
           0%, 4.526% { opacity: 0; transform: translate(0, 0); }
-          4.651% { opacity: 1; transform: translate(-8px, 8px); }
-          5.526% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          4.651% { opacity: 1; transform: translate(-12px, 12px); }
+          5.526% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-1-3 { animation: shard-1-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-1-3 {
           0%, 4.526% { opacity: 0; transform: translate(0, 0); }
-          4.651% { opacity: 1; transform: translate(8px, 8px); }
-          5.526% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          4.651% { opacity: 1; transform: translate(12px, 12px); }
+          5.526% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-1 { animation: impact-1 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -421,6 +447,13 @@
         0%, 0.813% { opacity: 0; }
         3.938%, 7.062% { opacity: 1; }
         7.094%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-1 { animation: clear-frame-1 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-1 {
+        0%, 4.526% { opacity: 0; }
+        4.558%, 8.036% { opacity: 1; }
+        8.067%, 100% { opacity: 0; }
       }
 
       .weapon-frame-1 { animation: weapon-frame-1 32s steps(1, end) infinite; opacity: 0; }
@@ -444,6 +477,12 @@
         8.145% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-2 { animation: target-2 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-2 {
+        0%, 8.036% { opacity: 1; }
+        8.192%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-2 { animation: crater-2 32s linear infinite; opacity: 0; }
       @keyframes crater-2 {
         0%, 8.036% { opacity: 0; }
@@ -454,33 +493,33 @@
         .shard-2-0 { animation: shard-2-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-2-0 {
           0%, 8.036% { opacity: 0; transform: translate(0, 0); }
-          8.161% { opacity: 1; transform: translate(-8px, -8px); }
-          9.036% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          8.161% { opacity: 1; transform: translate(-12px, -12px); }
+          9.036% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-2-1 { animation: shard-2-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-2-1 {
           0%, 8.036% { opacity: 0; transform: translate(0, 0); }
-          8.161% { opacity: 1; transform: translate(8px, -8px); }
-          9.036% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          8.161% { opacity: 1; transform: translate(12px, -12px); }
+          9.036% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-2-2 { animation: shard-2-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-2-2 {
           0%, 8.036% { opacity: 0; transform: translate(0, 0); }
-          8.161% { opacity: 1; transform: translate(-8px, 8px); }
-          9.036% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          8.161% { opacity: 1; transform: translate(-12px, 12px); }
+          9.036% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-2-3 { animation: shard-2-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-2-3 {
           0%, 8.036% { opacity: 0; transform: translate(0, 0); }
-          8.161% { opacity: 1; transform: translate(8px, 8px); }
-          9.036% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          8.161% { opacity: 1; transform: translate(12px, 12px); }
+          9.036% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-2 { animation: impact-2 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -496,6 +535,13 @@
         0%, 3.938% { opacity: 0; }
         7.062%, 10.188% { opacity: 1; }
         10.219%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-2 { animation: clear-frame-2 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-2 {
+        0%, 8.036% { opacity: 0; }
+        8.067%, 11.033% { opacity: 1; }
+        11.064%, 100% { opacity: 0; }
       }
 
       .weapon-frame-2 { animation: weapon-frame-2 32s steps(1, end) infinite; opacity: 0; }
@@ -519,6 +565,12 @@
         11.142% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-3 { animation: target-3 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-3 {
+        0%, 11.033% { opacity: 1; }
+        11.189%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-3 { animation: crater-3 32s linear infinite; opacity: 0; }
       @keyframes crater-3 {
         0%, 11.033% { opacity: 0; }
@@ -529,33 +581,33 @@
         .shard-3-0 { animation: shard-3-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-3-0 {
           0%, 11.033% { opacity: 0; transform: translate(0, 0); }
-          11.158% { opacity: 1; transform: translate(-8px, -8px); }
-          12.033% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          11.158% { opacity: 1; transform: translate(-12px, -12px); }
+          12.033% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-3-1 { animation: shard-3-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-3-1 {
           0%, 11.033% { opacity: 0; transform: translate(0, 0); }
-          11.158% { opacity: 1; transform: translate(8px, -8px); }
-          12.033% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          11.158% { opacity: 1; transform: translate(12px, -12px); }
+          12.033% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-3-2 { animation: shard-3-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-3-2 {
           0%, 11.033% { opacity: 0; transform: translate(0, 0); }
-          11.158% { opacity: 1; transform: translate(-8px, 8px); }
-          12.033% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          11.158% { opacity: 1; transform: translate(-12px, 12px); }
+          12.033% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-3-3 { animation: shard-3-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-3-3 {
           0%, 11.033% { opacity: 0; transform: translate(0, 0); }
-          11.158% { opacity: 1; transform: translate(8px, 8px); }
-          12.033% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          11.158% { opacity: 1; transform: translate(12px, 12px); }
+          12.033% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-3 { animation: impact-3 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -571,6 +623,13 @@
         0%, 7.062% { opacity: 0; }
         10.188%, 13.313% { opacity: 1; }
         13.344%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-3 { animation: clear-frame-3 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-3 {
+        0%, 11.033% { opacity: 0; }
+        11.064%, 13.901% { opacity: 1; }
+        13.933%, 100% { opacity: 0; }
       }
 
       .weapon-frame-3 { animation: weapon-frame-3 32s steps(1, end) infinite; opacity: 0; }
@@ -594,6 +653,12 @@
         14.011% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-4 { animation: target-4 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-4 {
+        0%, 13.901% { opacity: 1; }
+        14.058%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-4 { animation: crater-4 32s linear infinite; opacity: 0; }
       @keyframes crater-4 {
         0%, 13.901% { opacity: 0; }
@@ -604,33 +669,33 @@
         .shard-4-0 { animation: shard-4-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-4-0 {
           0%, 13.901% { opacity: 0; transform: translate(0, 0); }
-          14.026% { opacity: 1; transform: translate(-8px, -8px); }
-          14.901% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          14.026% { opacity: 1; transform: translate(-12px, -12px); }
+          14.901% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-4-1 { animation: shard-4-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-4-1 {
           0%, 13.901% { opacity: 0; transform: translate(0, 0); }
-          14.026% { opacity: 1; transform: translate(8px, -8px); }
-          14.901% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          14.026% { opacity: 1; transform: translate(12px, -12px); }
+          14.901% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-4-2 { animation: shard-4-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-4-2 {
           0%, 13.901% { opacity: 0; transform: translate(0, 0); }
-          14.026% { opacity: 1; transform: translate(-8px, 8px); }
-          14.901% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          14.026% { opacity: 1; transform: translate(-12px, 12px); }
+          14.901% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-4-3 { animation: shard-4-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-4-3 {
           0%, 13.901% { opacity: 0; transform: translate(0, 0); }
-          14.026% { opacity: 1; transform: translate(8px, 8px); }
-          14.901% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          14.026% { opacity: 1; transform: translate(12px, 12px); }
+          14.901% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-4 { animation: impact-4 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -646,6 +711,13 @@
         0%, 10.188% { opacity: 0; }
         13.313%, 16.438% { opacity: 1; }
         16.469%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-4 { animation: clear-frame-4 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-4 {
+        0%, 13.901% { opacity: 0; }
+        13.933%, 17.796% { opacity: 1; }
+        17.827%, 100% { opacity: 0; }
       }
 
       .weapon-frame-4 { animation: weapon-frame-4 32s steps(1, end) infinite; opacity: 0; }
@@ -669,6 +741,12 @@
         17.905% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-5 { animation: target-5 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-5 {
+        0%, 17.796% { opacity: 1; }
+        17.952%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-5 { animation: crater-5 32s linear infinite; opacity: 0; }
       @keyframes crater-5 {
         0%, 17.796% { opacity: 0; }
@@ -679,33 +757,33 @@
         .shard-5-0 { animation: shard-5-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-5-0 {
           0%, 17.796% { opacity: 0; transform: translate(0, 0); }
-          17.921% { opacity: 1; transform: translate(-8px, -8px); }
-          18.796% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          17.921% { opacity: 1; transform: translate(-12px, -12px); }
+          18.796% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-5-1 { animation: shard-5-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-5-1 {
           0%, 17.796% { opacity: 0; transform: translate(0, 0); }
-          17.921% { opacity: 1; transform: translate(8px, -8px); }
-          18.796% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          17.921% { opacity: 1; transform: translate(12px, -12px); }
+          18.796% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-5-2 { animation: shard-5-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-5-2 {
           0%, 17.796% { opacity: 0; transform: translate(0, 0); }
-          17.921% { opacity: 1; transform: translate(-8px, 8px); }
-          18.796% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          17.921% { opacity: 1; transform: translate(-12px, 12px); }
+          18.796% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-5-3 { animation: shard-5-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-5-3 {
           0%, 17.796% { opacity: 0; transform: translate(0, 0); }
-          17.921% { opacity: 1; transform: translate(8px, 8px); }
-          18.796% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          17.921% { opacity: 1; transform: translate(12px, 12px); }
+          18.796% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-5 { animation: impact-5 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -721,6 +799,13 @@
         0%, 13.313% { opacity: 0; }
         16.438%, 19.563% { opacity: 1; }
         19.594%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-5 { animation: clear-frame-5 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-5 {
+        0%, 17.796% { opacity: 0; }
+        17.827%, 20.151% { opacity: 1; }
+        20.183%, 100% { opacity: 0; }
       }
 
       .weapon-frame-5 { animation: weapon-frame-5 32s steps(1, end) infinite; opacity: 0; }
@@ -744,6 +829,12 @@
         20.261% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-6 { animation: target-6 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-6 {
+        0%, 20.151% { opacity: 1; }
+        20.308%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-6 { animation: crater-6 32s linear infinite; opacity: 0; }
       @keyframes crater-6 {
         0%, 20.151% { opacity: 0; }
@@ -754,33 +845,33 @@
         .shard-6-0 { animation: shard-6-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-6-0 {
           0%, 20.151% { opacity: 0; transform: translate(0, 0); }
-          20.276% { opacity: 1; transform: translate(-8px, -8px); }
-          21.151% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          20.276% { opacity: 1; transform: translate(-12px, -12px); }
+          21.151% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-6-1 { animation: shard-6-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-6-1 {
           0%, 20.151% { opacity: 0; transform: translate(0, 0); }
-          20.276% { opacity: 1; transform: translate(8px, -8px); }
-          21.151% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          20.276% { opacity: 1; transform: translate(12px, -12px); }
+          21.151% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-6-2 { animation: shard-6-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-6-2 {
           0%, 20.151% { opacity: 0; transform: translate(0, 0); }
-          20.276% { opacity: 1; transform: translate(-8px, 8px); }
-          21.151% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          20.276% { opacity: 1; transform: translate(-12px, 12px); }
+          21.151% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-6-3 { animation: shard-6-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-6-3 {
           0%, 20.151% { opacity: 0; transform: translate(0, 0); }
-          20.276% { opacity: 1; transform: translate(8px, 8px); }
-          21.151% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          20.276% { opacity: 1; transform: translate(12px, 12px); }
+          21.151% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-6 { animation: impact-6 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -796,6 +887,13 @@
         0%, 16.438% { opacity: 0; }
         19.563%, 22.688% { opacity: 1; }
         22.719%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-6 { animation: clear-frame-6 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-6 {
+        0%, 20.151% { opacity: 0; }
+        20.183%, 23.917% { opacity: 1; }
+        23.949%, 100% { opacity: 0; }
       }
 
       .weapon-frame-6 { animation: weapon-frame-6 32s steps(1, end) infinite; opacity: 0; }
@@ -819,6 +917,12 @@
         24.027% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-7 { animation: target-7 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-7 {
+        0%, 23.917% { opacity: 1; }
+        24.074%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-7 { animation: crater-7 32s linear infinite; opacity: 0; }
       @keyframes crater-7 {
         0%, 23.917% { opacity: 0; }
@@ -829,33 +933,33 @@
         .shard-7-0 { animation: shard-7-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-7-0 {
           0%, 23.917% { opacity: 0; transform: translate(0, 0); }
-          24.042% { opacity: 1; transform: translate(-8px, -8px); }
-          24.917% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          24.042% { opacity: 1; transform: translate(-12px, -12px); }
+          24.917% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-7-1 { animation: shard-7-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-7-1 {
           0%, 23.917% { opacity: 0; transform: translate(0, 0); }
-          24.042% { opacity: 1; transform: translate(8px, -8px); }
-          24.917% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          24.042% { opacity: 1; transform: translate(12px, -12px); }
+          24.917% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-7-2 { animation: shard-7-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-7-2 {
           0%, 23.917% { opacity: 0; transform: translate(0, 0); }
-          24.042% { opacity: 1; transform: translate(-8px, 8px); }
-          24.917% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          24.042% { opacity: 1; transform: translate(-12px, 12px); }
+          24.917% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-7-3 { animation: shard-7-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-7-3 {
           0%, 23.917% { opacity: 0; transform: translate(0, 0); }
-          24.042% { opacity: 1; transform: translate(8px, 8px); }
-          24.917% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          24.042% { opacity: 1; transform: translate(12px, 12px); }
+          24.917% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-7 { animation: impact-7 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -871,6 +975,13 @@
         0%, 19.563% { opacity: 0; }
         22.688%, 25.813% { opacity: 1; }
         25.844%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-7 { animation: clear-frame-7 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-7 {
+        0%, 23.917% { opacity: 0; }
+        23.949%, 26.401% { opacity: 1; }
+        26.433%, 100% { opacity: 0; }
       }
 
       .weapon-frame-7 { animation: weapon-frame-7 32s steps(1, end) infinite; opacity: 0; }
@@ -894,6 +1005,12 @@
         26.511% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-8 { animation: target-8 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-8 {
+        0%, 26.401% { opacity: 1; }
+        26.558%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-8 { animation: crater-8 32s linear infinite; opacity: 0; }
       @keyframes crater-8 {
         0%, 26.401% { opacity: 0; }
@@ -904,33 +1021,33 @@
         .shard-8-0 { animation: shard-8-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-8-0 {
           0%, 26.401% { opacity: 0; transform: translate(0, 0); }
-          26.526% { opacity: 1; transform: translate(-8px, -8px); }
-          27.401% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          26.526% { opacity: 1; transform: translate(-12px, -12px); }
+          27.401% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-8-1 { animation: shard-8-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-8-1 {
           0%, 26.401% { opacity: 0; transform: translate(0, 0); }
-          26.526% { opacity: 1; transform: translate(8px, -8px); }
-          27.401% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          26.526% { opacity: 1; transform: translate(12px, -12px); }
+          27.401% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-8-2 { animation: shard-8-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-8-2 {
           0%, 26.401% { opacity: 0; transform: translate(0, 0); }
-          26.526% { opacity: 1; transform: translate(-8px, 8px); }
-          27.401% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          26.526% { opacity: 1; transform: translate(-12px, 12px); }
+          27.401% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-8-3 { animation: shard-8-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-8-3 {
           0%, 26.401% { opacity: 0; transform: translate(0, 0); }
-          26.526% { opacity: 1; transform: translate(8px, 8px); }
-          27.401% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          26.526% { opacity: 1; transform: translate(12px, 12px); }
+          27.401% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-8 { animation: impact-8 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -946,6 +1063,13 @@
         0%, 22.688% { opacity: 0; }
         25.813%, 28.938% { opacity: 1; }
         28.969%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-8 { animation: clear-frame-8 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-8 {
+        0%, 26.401% { opacity: 0; }
+        26.433%, 30.167% { opacity: 1; }
+        30.199%, 100% { opacity: 0; }
       }
 
       .weapon-frame-8 { animation: weapon-frame-8 32s steps(1, end) infinite; opacity: 0; }
@@ -969,6 +1093,12 @@
         30.277% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-9 { animation: target-9 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-9 {
+        0%, 30.167% { opacity: 1; }
+        30.324%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-9 { animation: crater-9 32s linear infinite; opacity: 0; }
       @keyframes crater-9 {
         0%, 30.167% { opacity: 0; }
@@ -979,33 +1109,33 @@
         .shard-9-0 { animation: shard-9-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-9-0 {
           0%, 30.167% { opacity: 0; transform: translate(0, 0); }
-          30.292% { opacity: 1; transform: translate(-8px, -8px); }
-          31.167% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          30.292% { opacity: 1; transform: translate(-12px, -12px); }
+          31.167% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-9-1 { animation: shard-9-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-9-1 {
           0%, 30.167% { opacity: 0; transform: translate(0, 0); }
-          30.292% { opacity: 1; transform: translate(8px, -8px); }
-          31.167% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          30.292% { opacity: 1; transform: translate(12px, -12px); }
+          31.167% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-9-2 { animation: shard-9-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-9-2 {
           0%, 30.167% { opacity: 0; transform: translate(0, 0); }
-          30.292% { opacity: 1; transform: translate(-8px, 8px); }
-          31.167% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          30.292% { opacity: 1; transform: translate(-12px, 12px); }
+          31.167% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-9-3 { animation: shard-9-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-9-3 {
           0%, 30.167% { opacity: 0; transform: translate(0, 0); }
-          30.292% { opacity: 1; transform: translate(8px, 8px); }
-          31.167% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          30.292% { opacity: 1; transform: translate(12px, 12px); }
+          31.167% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-9 { animation: impact-9 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1029,6 +1159,13 @@
         0%, 25.813% { opacity: 0; }
         28.938%, 32.063% { opacity: 1; }
         32.094%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-9 { animation: clear-frame-9 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-9 {
+        0%, 30.167% { opacity: 0; }
+        30.199%, 33.036% { opacity: 1; }
+        33.067%, 100% { opacity: 0; }
       }
 
       .weapon-frame-9 { animation: weapon-frame-9 32s steps(1, end) infinite; opacity: 0; }
@@ -1068,6 +1205,12 @@
         33.145% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-10 { animation: target-10 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-10 {
+        0%, 33.036% { opacity: 1; }
+        33.192%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-10 { animation: crater-10 32s linear infinite; opacity: 0; }
       @keyframes crater-10 {
         0%, 33.036% { opacity: 0; }
@@ -1078,33 +1221,33 @@
         .shard-10-0 { animation: shard-10-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-10-0 {
           0%, 33.036% { opacity: 0; transform: translate(0, 0); }
-          33.161% { opacity: 1; transform: translate(-8px, -8px); }
-          34.036% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          33.161% { opacity: 1; transform: translate(-12px, -12px); }
+          34.036% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-10-1 { animation: shard-10-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-10-1 {
           0%, 33.036% { opacity: 0; transform: translate(0, 0); }
-          33.161% { opacity: 1; transform: translate(8px, -8px); }
-          34.036% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          33.161% { opacity: 1; transform: translate(12px, -12px); }
+          34.036% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-10-2 { animation: shard-10-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-10-2 {
           0%, 33.036% { opacity: 0; transform: translate(0, 0); }
-          33.161% { opacity: 1; transform: translate(-8px, 8px); }
-          34.036% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          33.161% { opacity: 1; transform: translate(-12px, 12px); }
+          34.036% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-10-3 { animation: shard-10-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-10-3 {
           0%, 33.036% { opacity: 0; transform: translate(0, 0); }
-          33.161% { opacity: 1; transform: translate(8px, 8px); }
-          34.036% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          33.161% { opacity: 1; transform: translate(12px, 12px); }
+          34.036% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-10 { animation: impact-10 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1120,6 +1263,13 @@
         0%, 28.938% { opacity: 0; }
         32.063%, 35.188% { opacity: 1; }
         35.219%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-10 { animation: clear-frame-10 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-10 {
+        0%, 33.036% { opacity: 0; }
+        33.067%, 36.417% { opacity: 1; }
+        36.449%, 100% { opacity: 0; }
       }
 
       .weapon-frame-10 { animation: weapon-frame-10 32s steps(1, end) infinite; opacity: 0; }
@@ -1143,6 +1293,12 @@
         36.527% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-11 { animation: target-11 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-11 {
+        0%, 36.417% { opacity: 1; }
+        36.574%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-11 { animation: crater-11 32s linear infinite; opacity: 0; }
       @keyframes crater-11 {
         0%, 36.417% { opacity: 0; }
@@ -1153,33 +1309,33 @@
         .shard-11-0 { animation: shard-11-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-11-0 {
           0%, 36.417% { opacity: 0; transform: translate(0, 0); }
-          36.542% { opacity: 1; transform: translate(-8px, -8px); }
-          37.417% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          36.542% { opacity: 1; transform: translate(-12px, -12px); }
+          37.417% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-11-1 { animation: shard-11-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-11-1 {
           0%, 36.417% { opacity: 0; transform: translate(0, 0); }
-          36.542% { opacity: 1; transform: translate(8px, -8px); }
-          37.417% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          36.542% { opacity: 1; transform: translate(12px, -12px); }
+          37.417% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-11-2 { animation: shard-11-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-11-2 {
           0%, 36.417% { opacity: 0; transform: translate(0, 0); }
-          36.542% { opacity: 1; transform: translate(-8px, 8px); }
-          37.417% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          36.542% { opacity: 1; transform: translate(-12px, 12px); }
+          37.417% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-11-3 { animation: shard-11-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-11-3 {
           0%, 36.417% { opacity: 0; transform: translate(0, 0); }
-          36.542% { opacity: 1; transform: translate(8px, 8px); }
-          37.417% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          36.542% { opacity: 1; transform: translate(12px, 12px); }
+          37.417% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-11 { animation: impact-11 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1195,6 +1351,13 @@
         0%, 32.063% { opacity: 0; }
         35.188%, 38.313% { opacity: 1; }
         38.344%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-11 { animation: clear-frame-11 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-11 {
+        0%, 36.417% { opacity: 0; }
+        36.449%, 39.030% { opacity: 1; }
+        39.061%, 100% { opacity: 0; }
       }
 
       .weapon-frame-11 { animation: weapon-frame-11 32s steps(1, end) infinite; opacity: 0; }
@@ -1218,6 +1381,12 @@
         39.139% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-12 { animation: target-12 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-12 {
+        0%, 39.030% { opacity: 1; }
+        39.186%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-12 { animation: crater-12 32s linear infinite; opacity: 0; }
       @keyframes crater-12 {
         0%, 39.030% { opacity: 0; }
@@ -1228,33 +1397,33 @@
         .shard-12-0 { animation: shard-12-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-12-0 {
           0%, 39.030% { opacity: 0; transform: translate(0, 0); }
-          39.155% { opacity: 1; transform: translate(-8px, -8px); }
-          40.030% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          39.155% { opacity: 1; transform: translate(-12px, -12px); }
+          40.030% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-12-1 { animation: shard-12-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-12-1 {
           0%, 39.030% { opacity: 0; transform: translate(0, 0); }
-          39.155% { opacity: 1; transform: translate(8px, -8px); }
-          40.030% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          39.155% { opacity: 1; transform: translate(12px, -12px); }
+          40.030% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-12-2 { animation: shard-12-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-12-2 {
           0%, 39.030% { opacity: 0; transform: translate(0, 0); }
-          39.155% { opacity: 1; transform: translate(-8px, 8px); }
-          40.030% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          39.155% { opacity: 1; transform: translate(-12px, 12px); }
+          40.030% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-12-3 { animation: shard-12-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-12-3 {
           0%, 39.030% { opacity: 0; transform: translate(0, 0); }
-          39.155% { opacity: 1; transform: translate(8px, 8px); }
-          40.030% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          39.155% { opacity: 1; transform: translate(12px, 12px); }
+          40.030% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-12 { animation: impact-12 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1270,6 +1439,13 @@
         0%, 35.188% { opacity: 0; }
         38.313%, 41.438% { opacity: 1; }
         41.469%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-12 { animation: clear-frame-12 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-12 {
+        0%, 39.030% { opacity: 0; }
+        39.061%, 42.155% { opacity: 1; }
+        42.186%, 100% { opacity: 0; }
       }
 
       .weapon-frame-12 { animation: weapon-frame-12 32s steps(1, end) infinite; opacity: 0; }
@@ -1293,6 +1469,12 @@
         42.264% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-13 { animation: target-13 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-13 {
+        0%, 42.155% { opacity: 1; }
+        42.311%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-13 { animation: crater-13 32s linear infinite; opacity: 0; }
       @keyframes crater-13 {
         0%, 42.155% { opacity: 0; }
@@ -1303,33 +1485,33 @@
         .shard-13-0 { animation: shard-13-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-13-0 {
           0%, 42.155% { opacity: 0; transform: translate(0, 0); }
-          42.280% { opacity: 1; transform: translate(-8px, -8px); }
-          43.155% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          42.280% { opacity: 1; transform: translate(-12px, -12px); }
+          43.155% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-13-1 { animation: shard-13-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-13-1 {
           0%, 42.155% { opacity: 0; transform: translate(0, 0); }
-          42.280% { opacity: 1; transform: translate(8px, -8px); }
-          43.155% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          42.280% { opacity: 1; transform: translate(12px, -12px); }
+          43.155% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-13-2 { animation: shard-13-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-13-2 {
           0%, 42.155% { opacity: 0; transform: translate(0, 0); }
-          42.280% { opacity: 1; transform: translate(-8px, 8px); }
-          43.155% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          42.280% { opacity: 1; transform: translate(-12px, 12px); }
+          43.155% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-13-3 { animation: shard-13-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-13-3 {
           0%, 42.155% { opacity: 0; transform: translate(0, 0); }
-          42.280% { opacity: 1; transform: translate(8px, 8px); }
-          43.155% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          42.280% { opacity: 1; transform: translate(12px, 12px); }
+          43.155% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-13 { animation: impact-13 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1345,6 +1527,13 @@
         0%, 38.313% { opacity: 0; }
         41.438%, 44.563% { opacity: 1; }
         44.594%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-13 { animation: clear-frame-13 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-13 {
+        0%, 42.155% { opacity: 0; }
+        42.186%, 45.151% { opacity: 1; }
+        45.183%, 100% { opacity: 0; }
       }
 
       .weapon-frame-13 { animation: weapon-frame-13 32s steps(1, end) infinite; opacity: 0; }
@@ -1368,6 +1557,12 @@
         45.261% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-14 { animation: target-14 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-14 {
+        0%, 45.151% { opacity: 1; }
+        45.308%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-14 { animation: crater-14 32s linear infinite; opacity: 0; }
       @keyframes crater-14 {
         0%, 45.151% { opacity: 0; }
@@ -1378,33 +1573,33 @@
         .shard-14-0 { animation: shard-14-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-14-0 {
           0%, 45.151% { opacity: 0; transform: translate(0, 0); }
-          45.276% { opacity: 1; transform: translate(-8px, -8px); }
-          46.151% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          45.276% { opacity: 1; transform: translate(-12px, -12px); }
+          46.151% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-14-1 { animation: shard-14-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-14-1 {
           0%, 45.151% { opacity: 0; transform: translate(0, 0); }
-          45.276% { opacity: 1; transform: translate(8px, -8px); }
-          46.151% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          45.276% { opacity: 1; transform: translate(12px, -12px); }
+          46.151% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-14-2 { animation: shard-14-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-14-2 {
           0%, 45.151% { opacity: 0; transform: translate(0, 0); }
-          45.276% { opacity: 1; transform: translate(-8px, 8px); }
-          46.151% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          45.276% { opacity: 1; transform: translate(-12px, 12px); }
+          46.151% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-14-3 { animation: shard-14-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-14-3 {
           0%, 45.151% { opacity: 0; transform: translate(0, 0); }
-          45.276% { opacity: 1; transform: translate(8px, 8px); }
-          46.151% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          45.276% { opacity: 1; transform: translate(12px, 12px); }
+          46.151% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-14 { animation: impact-14 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1420,6 +1615,13 @@
         0%, 41.438% { opacity: 0; }
         44.563%, 47.688% { opacity: 1; }
         47.719%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-14 { animation: clear-frame-14 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-14 {
+        0%, 45.151% { opacity: 0; }
+        45.183%, 48.276% { opacity: 1; }
+        48.308%, 100% { opacity: 0; }
       }
 
       .weapon-frame-14 { animation: weapon-frame-14 32s steps(1, end) infinite; opacity: 0; }
@@ -1443,6 +1645,12 @@
         48.386% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-15 { animation: target-15 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-15 {
+        0%, 48.276% { opacity: 1; }
+        48.433%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-15 { animation: crater-15 32s linear infinite; opacity: 0; }
       @keyframes crater-15 {
         0%, 48.276% { opacity: 0; }
@@ -1453,33 +1661,33 @@
         .shard-15-0 { animation: shard-15-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-15-0 {
           0%, 48.276% { opacity: 0; transform: translate(0, 0); }
-          48.401% { opacity: 1; transform: translate(-8px, -8px); }
-          49.276% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          48.401% { opacity: 1; transform: translate(-12px, -12px); }
+          49.276% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-15-1 { animation: shard-15-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-15-1 {
           0%, 48.276% { opacity: 0; transform: translate(0, 0); }
-          48.401% { opacity: 1; transform: translate(8px, -8px); }
-          49.276% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          48.401% { opacity: 1; transform: translate(12px, -12px); }
+          49.276% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-15-2 { animation: shard-15-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-15-2 {
           0%, 48.276% { opacity: 0; transform: translate(0, 0); }
-          48.401% { opacity: 1; transform: translate(-8px, 8px); }
-          49.276% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          48.401% { opacity: 1; transform: translate(-12px, 12px); }
+          49.276% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-15-3 { animation: shard-15-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-15-3 {
           0%, 48.276% { opacity: 0; transform: translate(0, 0); }
-          48.401% { opacity: 1; transform: translate(8px, 8px); }
-          49.276% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          48.401% { opacity: 1; transform: translate(12px, 12px); }
+          49.276% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-15 { animation: impact-15 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1495,6 +1703,13 @@
         0%, 44.563% { opacity: 0; }
         47.688%, 50.813% { opacity: 1; }
         50.844%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-15 { animation: clear-frame-15 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-15 {
+        0%, 48.276% { opacity: 0; }
+        48.308%, 51.401% { opacity: 1; }
+        51.433%, 100% { opacity: 0; }
       }
 
       .weapon-frame-15 { animation: weapon-frame-15 32s steps(1, end) infinite; opacity: 0; }
@@ -1518,6 +1733,12 @@
         51.511% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-16 { animation: target-16 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-16 {
+        0%, 51.401% { opacity: 1; }
+        51.558%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-16 { animation: crater-16 32s linear infinite; opacity: 0; }
       @keyframes crater-16 {
         0%, 51.401% { opacity: 0; }
@@ -1528,33 +1749,33 @@
         .shard-16-0 { animation: shard-16-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-16-0 {
           0%, 51.401% { opacity: 0; transform: translate(0, 0); }
-          51.526% { opacity: 1; transform: translate(-8px, -8px); }
-          52.401% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          51.526% { opacity: 1; transform: translate(-12px, -12px); }
+          52.401% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-16-1 { animation: shard-16-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-16-1 {
           0%, 51.401% { opacity: 0; transform: translate(0, 0); }
-          51.526% { opacity: 1; transform: translate(8px, -8px); }
-          52.401% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          51.526% { opacity: 1; transform: translate(12px, -12px); }
+          52.401% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-16-2 { animation: shard-16-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-16-2 {
           0%, 51.401% { opacity: 0; transform: translate(0, 0); }
-          51.526% { opacity: 1; transform: translate(-8px, 8px); }
-          52.401% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          51.526% { opacity: 1; transform: translate(-12px, 12px); }
+          52.401% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-16-3 { animation: shard-16-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-16-3 {
           0%, 51.401% { opacity: 0; transform: translate(0, 0); }
-          51.526% { opacity: 1; transform: translate(8px, 8px); }
-          52.401% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          51.526% { opacity: 1; transform: translate(12px, 12px); }
+          52.401% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-16 { animation: impact-16 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1570,6 +1791,13 @@
         0%, 47.688% { opacity: 0; }
         50.813%, 53.938% { opacity: 1; }
         53.969%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-16 { animation: clear-frame-16 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-16 {
+        0%, 51.401% { opacity: 0; }
+        51.433%, 54.655% { opacity: 1; }
+        54.686%, 100% { opacity: 0; }
       }
 
       .weapon-frame-16 { animation: weapon-frame-16 32s steps(1, end) infinite; opacity: 0; }
@@ -1593,6 +1821,12 @@
         54.764% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-17 { animation: target-17 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-17 {
+        0%, 54.655% { opacity: 1; }
+        54.811%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-17 { animation: crater-17 32s linear infinite; opacity: 0; }
       @keyframes crater-17 {
         0%, 54.655% { opacity: 0; }
@@ -1603,33 +1837,33 @@
         .shard-17-0 { animation: shard-17-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-17-0 {
           0%, 54.655% { opacity: 0; transform: translate(0, 0); }
-          54.780% { opacity: 1; transform: translate(-8px, -8px); }
-          55.655% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          54.780% { opacity: 1; transform: translate(-12px, -12px); }
+          55.655% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-17-1 { animation: shard-17-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-17-1 {
           0%, 54.655% { opacity: 0; transform: translate(0, 0); }
-          54.780% { opacity: 1; transform: translate(8px, -8px); }
-          55.655% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          54.780% { opacity: 1; transform: translate(12px, -12px); }
+          55.655% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-17-2 { animation: shard-17-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-17-2 {
           0%, 54.655% { opacity: 0; transform: translate(0, 0); }
-          54.780% { opacity: 1; transform: translate(-8px, 8px); }
-          55.655% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          54.780% { opacity: 1; transform: translate(-12px, 12px); }
+          55.655% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-17-3 { animation: shard-17-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-17-3 {
           0%, 54.655% { opacity: 0; transform: translate(0, 0); }
-          54.780% { opacity: 1; transform: translate(8px, 8px); }
-          55.655% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          54.780% { opacity: 1; transform: translate(12px, 12px); }
+          55.655% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-17 { animation: impact-17 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1645,6 +1879,13 @@
         0%, 50.813% { opacity: 0; }
         53.938%, 57.063% { opacity: 1; }
         57.094%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-17 { animation: clear-frame-17 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-17 {
+        0%, 54.655% { opacity: 0; }
+        54.686%, 58.164% { opacity: 1; }
+        58.196%, 100% { opacity: 0; }
       }
 
       .weapon-frame-17 { animation: weapon-frame-17 32s steps(1, end) infinite; opacity: 0; }
@@ -1668,6 +1909,12 @@
         58.274% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-18 { animation: target-18 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-18 {
+        0%, 58.164% { opacity: 1; }
+        58.321%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-18 { animation: crater-18 32s linear infinite; opacity: 0; }
       @keyframes crater-18 {
         0%, 58.164% { opacity: 0; }
@@ -1678,33 +1925,33 @@
         .shard-18-0 { animation: shard-18-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-18-0 {
           0%, 58.164% { opacity: 0; transform: translate(0, 0); }
-          58.289% { opacity: 1; transform: translate(-8px, -8px); }
-          59.164% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          58.289% { opacity: 1; transform: translate(-12px, -12px); }
+          59.164% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-18-1 { animation: shard-18-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-18-1 {
           0%, 58.164% { opacity: 0; transform: translate(0, 0); }
-          58.289% { opacity: 1; transform: translate(8px, -8px); }
-          59.164% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          58.289% { opacity: 1; transform: translate(12px, -12px); }
+          59.164% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-18-2 { animation: shard-18-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-18-2 {
           0%, 58.164% { opacity: 0; transform: translate(0, 0); }
-          58.289% { opacity: 1; transform: translate(-8px, 8px); }
-          59.164% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          58.289% { opacity: 1; transform: translate(-12px, 12px); }
+          59.164% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-18-3 { animation: shard-18-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-18-3 {
           0%, 58.164% { opacity: 0; transform: translate(0, 0); }
-          58.289% { opacity: 1; transform: translate(8px, 8px); }
-          59.164% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          58.289% { opacity: 1; transform: translate(12px, 12px); }
+          59.164% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-18 { animation: impact-18 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1730,6 +1977,13 @@
         60.219%, 100% { opacity: 0; }
       }
 
+      .clear-frame-18 { animation: clear-frame-18 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-18 {
+        0%, 58.164% { opacity: 0; }
+        58.196%, 61.033% { opacity: 1; }
+        61.064%, 100% { opacity: 0; }
+      }
+
       .weapon-frame-18 { animation: weapon-frame-18 32s steps(1, end) infinite; opacity: 0; }
       @keyframes weapon-frame-18 {
         0%, 56.250% { opacity: 0; }
@@ -1751,6 +2005,12 @@
         61.142% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-19 { animation: target-19 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-19 {
+        0%, 61.033% { opacity: 1; }
+        61.189%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-19 { animation: crater-19 32s linear infinite; opacity: 0; }
       @keyframes crater-19 {
         0%, 61.033% { opacity: 0; }
@@ -1761,33 +2021,33 @@
         .shard-19-0 { animation: shard-19-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-19-0 {
           0%, 61.033% { opacity: 0; transform: translate(0, 0); }
-          61.158% { opacity: 1; transform: translate(-8px, -8px); }
-          62.033% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          61.158% { opacity: 1; transform: translate(-12px, -12px); }
+          62.033% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-19-1 { animation: shard-19-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-19-1 {
           0%, 61.033% { opacity: 0; transform: translate(0, 0); }
-          61.158% { opacity: 1; transform: translate(8px, -8px); }
-          62.033% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          61.158% { opacity: 1; transform: translate(12px, -12px); }
+          62.033% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-19-2 { animation: shard-19-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-19-2 {
           0%, 61.033% { opacity: 0; transform: translate(0, 0); }
-          61.158% { opacity: 1; transform: translate(-8px, 8px); }
-          62.033% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          61.158% { opacity: 1; transform: translate(-12px, 12px); }
+          62.033% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-19-3 { animation: shard-19-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-19-3 {
           0%, 61.033% { opacity: 0; transform: translate(0, 0); }
-          61.158% { opacity: 1; transform: translate(8px, 8px); }
-          62.033% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          61.158% { opacity: 1; transform: translate(12px, 12px); }
+          62.033% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-19 { animation: impact-19 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1803,6 +2063,13 @@
         0%, 57.063% { opacity: 0; }
         60.188%, 63.313% { opacity: 1; }
         63.344%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-19 { animation: clear-frame-19 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-19 {
+        0%, 61.033% { opacity: 0; }
+        61.064%, 63.901% { opacity: 1; }
+        63.933%, 100% { opacity: 0; }
       }
 
       .weapon-frame-19 { animation: weapon-frame-19 32s steps(1, end) infinite; opacity: 0; }
@@ -1826,6 +2093,12 @@
         64.011% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-20 { animation: target-20 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-20 {
+        0%, 63.901% { opacity: 1; }
+        64.058%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-20 { animation: crater-20 32s linear infinite; opacity: 0; }
       @keyframes crater-20 {
         0%, 63.901% { opacity: 0; }
@@ -1836,33 +2109,33 @@
         .shard-20-0 { animation: shard-20-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-20-0 {
           0%, 63.901% { opacity: 0; transform: translate(0, 0); }
-          64.026% { opacity: 1; transform: translate(-8px, -8px); }
-          64.901% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          64.026% { opacity: 1; transform: translate(-12px, -12px); }
+          64.901% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-20-1 { animation: shard-20-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-20-1 {
           0%, 63.901% { opacity: 0; transform: translate(0, 0); }
-          64.026% { opacity: 1; transform: translate(8px, -8px); }
-          64.901% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          64.026% { opacity: 1; transform: translate(12px, -12px); }
+          64.901% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-20-2 { animation: shard-20-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-20-2 {
           0%, 63.901% { opacity: 0; transform: translate(0, 0); }
-          64.026% { opacity: 1; transform: translate(-8px, 8px); }
-          64.901% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          64.026% { opacity: 1; transform: translate(-12px, 12px); }
+          64.901% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-20-3 { animation: shard-20-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-20-3 {
           0%, 63.901% { opacity: 0; transform: translate(0, 0); }
-          64.026% { opacity: 1; transform: translate(8px, 8px); }
-          64.901% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          64.026% { opacity: 1; transform: translate(12px, 12px); }
+          64.901% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-20 { animation: impact-20 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1888,6 +2161,13 @@
         66.469%, 100% { opacity: 0; }
       }
 
+      .clear-frame-20 { animation: clear-frame-20 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-20 {
+        0%, 63.901% { opacity: 0; }
+        63.933%, 67.155% { opacity: 1; }
+        67.186%, 100% { opacity: 0; }
+      }
+
       .weapon-frame-20 { animation: weapon-frame-20 32s steps(1, end) infinite; opacity: 0; }
       @keyframes weapon-frame-20 {
         0%, 62.500% { opacity: 0; }
@@ -1909,6 +2189,12 @@
         67.264% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-21 { animation: target-21 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-21 {
+        0%, 67.155% { opacity: 1; }
+        67.311%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-21 { animation: crater-21 32s linear infinite; opacity: 0; }
       @keyframes crater-21 {
         0%, 67.155% { opacity: 0; }
@@ -1919,33 +2205,33 @@
         .shard-21-0 { animation: shard-21-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-21-0 {
           0%, 67.155% { opacity: 0; transform: translate(0, 0); }
-          67.280% { opacity: 1; transform: translate(-8px, -8px); }
-          68.155% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          67.280% { opacity: 1; transform: translate(-12px, -12px); }
+          68.155% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-21-1 { animation: shard-21-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-21-1 {
           0%, 67.155% { opacity: 0; transform: translate(0, 0); }
-          67.280% { opacity: 1; transform: translate(8px, -8px); }
-          68.155% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          67.280% { opacity: 1; transform: translate(12px, -12px); }
+          68.155% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-21-2 { animation: shard-21-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-21-2 {
           0%, 67.155% { opacity: 0; transform: translate(0, 0); }
-          67.280% { opacity: 1; transform: translate(-8px, 8px); }
-          68.155% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          67.280% { opacity: 1; transform: translate(-12px, 12px); }
+          68.155% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-21-3 { animation: shard-21-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-21-3 {
           0%, 67.155% { opacity: 0; transform: translate(0, 0); }
-          67.280% { opacity: 1; transform: translate(8px, 8px); }
-          68.155% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          67.280% { opacity: 1; transform: translate(12px, 12px); }
+          68.155% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-21 { animation: impact-21 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -1961,6 +2247,13 @@
         0%, 63.313% { opacity: 0; }
         66.438%, 69.563% { opacity: 1; }
         69.594%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-21 { animation: clear-frame-21 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-21 {
+        0%, 67.155% { opacity: 0; }
+        67.186%, 70.792% { opacity: 1; }
+        70.824%, 100% { opacity: 0; }
       }
 
       .weapon-frame-21 { animation: weapon-frame-21 32s steps(1, end) infinite; opacity: 0; }
@@ -1984,6 +2277,12 @@
         70.902% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-22 { animation: target-22 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-22 {
+        0%, 70.792% { opacity: 1; }
+        70.949%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-22 { animation: crater-22 32s linear infinite; opacity: 0; }
       @keyframes crater-22 {
         0%, 70.792% { opacity: 0; }
@@ -1994,33 +2293,33 @@
         .shard-22-0 { animation: shard-22-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-22-0 {
           0%, 70.792% { opacity: 0; transform: translate(0, 0); }
-          70.917% { opacity: 1; transform: translate(-8px, -8px); }
-          71.792% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          70.917% { opacity: 1; transform: translate(-12px, -12px); }
+          71.792% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-22-1 { animation: shard-22-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-22-1 {
           0%, 70.792% { opacity: 0; transform: translate(0, 0); }
-          70.917% { opacity: 1; transform: translate(8px, -8px); }
-          71.792% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          70.917% { opacity: 1; transform: translate(12px, -12px); }
+          71.792% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-22-2 { animation: shard-22-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-22-2 {
           0%, 70.792% { opacity: 0; transform: translate(0, 0); }
-          70.917% { opacity: 1; transform: translate(-8px, 8px); }
-          71.792% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          70.917% { opacity: 1; transform: translate(-12px, 12px); }
+          71.792% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-22-3 { animation: shard-22-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-22-3 {
           0%, 70.792% { opacity: 0; transform: translate(0, 0); }
-          70.917% { opacity: 1; transform: translate(8px, 8px); }
-          71.792% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          70.917% { opacity: 1; transform: translate(12px, 12px); }
+          71.792% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-22 { animation: impact-22 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2046,6 +2345,13 @@
         72.719%, 100% { opacity: 0; }
       }
 
+      .clear-frame-22 { animation: clear-frame-22 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-22 {
+        0%, 70.792% { opacity: 0; }
+        70.824%, 73.276% { opacity: 1; }
+        73.308%, 100% { opacity: 0; }
+      }
+
       .weapon-frame-22 { animation: weapon-frame-22 32s steps(1, end) infinite; opacity: 0; }
       @keyframes weapon-frame-22 {
         0%, 68.750% { opacity: 0; }
@@ -2067,6 +2373,12 @@
         73.386% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-23 { animation: target-23 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-23 {
+        0%, 73.276% { opacity: 1; }
+        73.433%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-23 { animation: crater-23 32s linear infinite; opacity: 0; }
       @keyframes crater-23 {
         0%, 73.276% { opacity: 0; }
@@ -2077,33 +2389,33 @@
         .shard-23-0 { animation: shard-23-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-23-0 {
           0%, 73.276% { opacity: 0; transform: translate(0, 0); }
-          73.401% { opacity: 1; transform: translate(-8px, -8px); }
-          74.276% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          73.401% { opacity: 1; transform: translate(-12px, -12px); }
+          74.276% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-23-1 { animation: shard-23-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-23-1 {
           0%, 73.276% { opacity: 0; transform: translate(0, 0); }
-          73.401% { opacity: 1; transform: translate(8px, -8px); }
-          74.276% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          73.401% { opacity: 1; transform: translate(12px, -12px); }
+          74.276% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-23-2 { animation: shard-23-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-23-2 {
           0%, 73.276% { opacity: 0; transform: translate(0, 0); }
-          73.401% { opacity: 1; transform: translate(-8px, 8px); }
-          74.276% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          73.401% { opacity: 1; transform: translate(-12px, 12px); }
+          74.276% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-23-3 { animation: shard-23-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-23-3 {
           0%, 73.276% { opacity: 0; transform: translate(0, 0); }
-          73.401% { opacity: 1; transform: translate(8px, 8px); }
-          74.276% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          73.401% { opacity: 1; transform: translate(12px, 12px); }
+          74.276% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-23 { animation: impact-23 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2119,6 +2431,13 @@
         0%, 69.563% { opacity: 0; }
         72.688%, 75.813% { opacity: 1; }
         75.844%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-23 { animation: clear-frame-23 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-23 {
+        0%, 73.276% { opacity: 0; }
+        73.308%, 76.530% { opacity: 1; }
+        76.561%, 100% { opacity: 0; }
       }
 
       .weapon-frame-23 { animation: weapon-frame-23 32s steps(1, end) infinite; opacity: 0; }
@@ -2142,6 +2461,12 @@
         76.639% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-24 { animation: target-24 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-24 {
+        0%, 76.530% { opacity: 1; }
+        76.686%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-24 { animation: crater-24 32s linear infinite; opacity: 0; }
       @keyframes crater-24 {
         0%, 76.530% { opacity: 0; }
@@ -2152,33 +2477,33 @@
         .shard-24-0 { animation: shard-24-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-24-0 {
           0%, 76.530% { opacity: 0; transform: translate(0, 0); }
-          76.655% { opacity: 1; transform: translate(-8px, -8px); }
-          77.530% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          76.655% { opacity: 1; transform: translate(-12px, -12px); }
+          77.530% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-24-1 { animation: shard-24-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-24-1 {
           0%, 76.530% { opacity: 0; transform: translate(0, 0); }
-          76.655% { opacity: 1; transform: translate(8px, -8px); }
-          77.530% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          76.655% { opacity: 1; transform: translate(12px, -12px); }
+          77.530% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-24-2 { animation: shard-24-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-24-2 {
           0%, 76.530% { opacity: 0; transform: translate(0, 0); }
-          76.655% { opacity: 1; transform: translate(-8px, 8px); }
-          77.530% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          76.655% { opacity: 1; transform: translate(-12px, 12px); }
+          77.530% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-24-3 { animation: shard-24-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-24-3 {
           0%, 76.530% { opacity: 0; transform: translate(0, 0); }
-          76.655% { opacity: 1; transform: translate(8px, 8px); }
-          77.530% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          76.655% { opacity: 1; transform: translate(12px, 12px); }
+          77.530% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-24 { animation: impact-24 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2194,6 +2519,13 @@
         0%, 72.688% { opacity: 0; }
         75.813%, 78.938% { opacity: 1; }
         78.969%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-24 { animation: clear-frame-24 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-24 {
+        0%, 76.530% { opacity: 0; }
+        76.561%, 79.655% { opacity: 1; }
+        79.686%, 100% { opacity: 0; }
       }
 
       .weapon-frame-24 { animation: weapon-frame-24 32s steps(1, end) infinite; opacity: 0; }
@@ -2217,6 +2549,12 @@
         79.764% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-25 { animation: target-25 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-25 {
+        0%, 79.655% { opacity: 1; }
+        79.811%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-25 { animation: crater-25 32s linear infinite; opacity: 0; }
       @keyframes crater-25 {
         0%, 79.655% { opacity: 0; }
@@ -2227,33 +2565,33 @@
         .shard-25-0 { animation: shard-25-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-25-0 {
           0%, 79.655% { opacity: 0; transform: translate(0, 0); }
-          79.780% { opacity: 1; transform: translate(-8px, -8px); }
-          80.655% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          79.780% { opacity: 1; transform: translate(-12px, -12px); }
+          80.655% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-25-1 { animation: shard-25-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-25-1 {
           0%, 79.655% { opacity: 0; transform: translate(0, 0); }
-          79.780% { opacity: 1; transform: translate(8px, -8px); }
-          80.655% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          79.780% { opacity: 1; transform: translate(12px, -12px); }
+          80.655% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-25-2 { animation: shard-25-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-25-2 {
           0%, 79.655% { opacity: 0; transform: translate(0, 0); }
-          79.780% { opacity: 1; transform: translate(-8px, 8px); }
-          80.655% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          79.780% { opacity: 1; transform: translate(-12px, 12px); }
+          80.655% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-25-3 { animation: shard-25-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-25-3 {
           0%, 79.655% { opacity: 0; transform: translate(0, 0); }
-          79.780% { opacity: 1; transform: translate(8px, 8px); }
-          80.655% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          79.780% { opacity: 1; transform: translate(12px, 12px); }
+          80.655% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-25 { animation: impact-25 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2269,6 +2607,13 @@
         0%, 75.813% { opacity: 0; }
         78.938%, 82.063% { opacity: 1; }
         82.094%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-25 { animation: clear-frame-25 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-25 {
+        0%, 79.655% { opacity: 0; }
+        79.686%, 83.036% { opacity: 1; }
+        83.067%, 100% { opacity: 0; }
       }
 
       .weapon-frame-25 { animation: weapon-frame-25 32s steps(1, end) infinite; opacity: 0; }
@@ -2292,6 +2637,12 @@
         83.145% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-26 { animation: target-26 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-26 {
+        0%, 83.036% { opacity: 1; }
+        83.192%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-26 { animation: crater-26 32s linear infinite; opacity: 0; }
       @keyframes crater-26 {
         0%, 83.036% { opacity: 0; }
@@ -2302,33 +2653,33 @@
         .shard-26-0 { animation: shard-26-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-26-0 {
           0%, 83.036% { opacity: 0; transform: translate(0, 0); }
-          83.161% { opacity: 1; transform: translate(-8px, -8px); }
-          84.036% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          83.161% { opacity: 1; transform: translate(-12px, -12px); }
+          84.036% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-26-1 { animation: shard-26-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-26-1 {
           0%, 83.036% { opacity: 0; transform: translate(0, 0); }
-          83.161% { opacity: 1; transform: translate(8px, -8px); }
-          84.036% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          83.161% { opacity: 1; transform: translate(12px, -12px); }
+          84.036% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-26-2 { animation: shard-26-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-26-2 {
           0%, 83.036% { opacity: 0; transform: translate(0, 0); }
-          83.161% { opacity: 1; transform: translate(-8px, 8px); }
-          84.036% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          83.161% { opacity: 1; transform: translate(-12px, 12px); }
+          84.036% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-26-3 { animation: shard-26-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-26-3 {
           0%, 83.036% { opacity: 0; transform: translate(0, 0); }
-          83.161% { opacity: 1; transform: translate(8px, 8px); }
-          84.036% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          83.161% { opacity: 1; transform: translate(12px, 12px); }
+          84.036% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-26 { animation: impact-26 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2344,6 +2695,13 @@
         0%, 78.938% { opacity: 0; }
         82.063%, 85.188% { opacity: 1; }
         85.219%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-26 { animation: clear-frame-26 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-26 {
+        0%, 83.036% { opacity: 0; }
+        83.067%, 85.776% { opacity: 1; }
+        85.808%, 100% { opacity: 0; }
       }
 
       .weapon-frame-26 { animation: weapon-frame-26 32s steps(1, end) infinite; opacity: 0; }
@@ -2367,6 +2725,12 @@
         85.886% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-27 { animation: target-27 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-27 {
+        0%, 85.776% { opacity: 1; }
+        85.933%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-27 { animation: crater-27 32s linear infinite; opacity: 0; }
       @keyframes crater-27 {
         0%, 85.776% { opacity: 0; }
@@ -2377,33 +2741,33 @@
         .shard-27-0 { animation: shard-27-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-27-0 {
           0%, 85.776% { opacity: 0; transform: translate(0, 0); }
-          85.901% { opacity: 1; transform: translate(-8px, -8px); }
-          86.776% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          85.901% { opacity: 1; transform: translate(-12px, -12px); }
+          86.776% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-27-1 { animation: shard-27-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-27-1 {
           0%, 85.776% { opacity: 0; transform: translate(0, 0); }
-          85.901% { opacity: 1; transform: translate(8px, -8px); }
-          86.776% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          85.901% { opacity: 1; transform: translate(12px, -12px); }
+          86.776% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-27-2 { animation: shard-27-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-27-2 {
           0%, 85.776% { opacity: 0; transform: translate(0, 0); }
-          85.901% { opacity: 1; transform: translate(-8px, 8px); }
-          86.776% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          85.901% { opacity: 1; transform: translate(-12px, 12px); }
+          86.776% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-27-3 { animation: shard-27-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-27-3 {
           0%, 85.776% { opacity: 0; transform: translate(0, 0); }
-          85.901% { opacity: 1; transform: translate(8px, 8px); }
-          86.776% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          85.901% { opacity: 1; transform: translate(12px, 12px); }
+          86.776% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-27 { animation: impact-27 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2419,6 +2783,13 @@
         0%, 82.063% { opacity: 0; }
         85.188%, 88.313% { opacity: 1; }
         88.344%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-27 { animation: clear-frame-27 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-27 {
+        0%, 85.776% { opacity: 0; }
+        85.808%, 88.901% { opacity: 1; }
+        88.933%, 100% { opacity: 0; }
       }
 
       .weapon-frame-27 { animation: weapon-frame-27 32s steps(1, end) infinite; opacity: 0; }
@@ -2442,6 +2813,12 @@
         89.011% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-28 { animation: target-28 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-28 {
+        0%, 88.901% { opacity: 1; }
+        89.058%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-28 { animation: crater-28 32s linear infinite; opacity: 0; }
       @keyframes crater-28 {
         0%, 88.901% { opacity: 0; }
@@ -2452,33 +2829,33 @@
         .shard-28-0 { animation: shard-28-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-0 {
           0%, 88.901% { opacity: 0; transform: translate(0, 0); }
-          89.026% { opacity: 1; transform: translate(-8px, -8px); }
-          89.901% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          89.026% { opacity: 1; transform: translate(-12px, -12px); }
+          89.901% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-28-1 { animation: shard-28-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-1 {
           0%, 88.901% { opacity: 0; transform: translate(0, 0); }
-          89.026% { opacity: 1; transform: translate(8px, -8px); }
-          89.901% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          89.026% { opacity: 1; transform: translate(12px, -12px); }
+          89.901% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-28-2 { animation: shard-28-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-2 {
           0%, 88.901% { opacity: 0; transform: translate(0, 0); }
-          89.026% { opacity: 1; transform: translate(-8px, 8px); }
-          89.901% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          89.026% { opacity: 1; transform: translate(-12px, 12px); }
+          89.901% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-28-3 { animation: shard-28-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-3 {
           0%, 88.901% { opacity: 0; transform: translate(0, 0); }
-          89.026% { opacity: 1; transform: translate(8px, 8px); }
-          89.901% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          89.026% { opacity: 1; transform: translate(12px, 12px); }
+          89.901% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-28 { animation: impact-28 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2504,6 +2881,13 @@
         91.469%, 100% { opacity: 0; }
       }
 
+      .clear-frame-28 { animation: clear-frame-28 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-28 {
+        0%, 88.901% { opacity: 0; }
+        88.933%, 92.796% { opacity: 1; }
+        92.827%, 100% { opacity: 0; }
+      }
+
       .weapon-frame-28 { animation: weapon-frame-28 32s steps(1, end) infinite; opacity: 0; }
       @keyframes weapon-frame-28 {
         0%, 87.500% { opacity: 0; }
@@ -2525,6 +2909,12 @@
         92.905% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-29 { animation: target-29 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-29 {
+        0%, 92.796% { opacity: 1; }
+        92.952%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-29 { animation: crater-29 32s linear infinite; opacity: 0; }
       @keyframes crater-29 {
         0%, 92.796% { opacity: 0; }
@@ -2535,33 +2925,33 @@
         .shard-29-0 { animation: shard-29-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-29-0 {
           0%, 92.796% { opacity: 0; transform: translate(0, 0); }
-          92.921% { opacity: 1; transform: translate(-8px, -8px); }
-          93.796% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          92.921% { opacity: 1; transform: translate(-12px, -12px); }
+          93.796% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-29-1 { animation: shard-29-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-29-1 {
           0%, 92.796% { opacity: 0; transform: translate(0, 0); }
-          92.921% { opacity: 1; transform: translate(8px, -8px); }
-          93.796% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          92.921% { opacity: 1; transform: translate(12px, -12px); }
+          93.796% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-29-2 { animation: shard-29-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-29-2 {
           0%, 92.796% { opacity: 0; transform: translate(0, 0); }
-          92.921% { opacity: 1; transform: translate(-8px, 8px); }
-          93.796% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          92.921% { opacity: 1; transform: translate(-12px, 12px); }
+          93.796% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-29-3 { animation: shard-29-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-29-3 {
           0%, 92.796% { opacity: 0; transform: translate(0, 0); }
-          92.921% { opacity: 1; transform: translate(8px, 8px); }
-          93.796% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          92.921% { opacity: 1; transform: translate(12px, 12px); }
+          93.796% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-29 { animation: impact-29 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2585,6 +2975,13 @@
         0%, 88.313% { opacity: 0; }
         91.438%, 94.563% { opacity: 1; }
         94.594%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-29 { animation: clear-frame-29 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-29 {
+        0%, 92.796% { opacity: 0; }
+        92.827%, 95.792% { opacity: 1; }
+        95.824%, 100% { opacity: 0; }
       }
 
       .weapon-frame-29 { animation: weapon-frame-29 32s steps(1, end) infinite; opacity: 0; }
@@ -2624,6 +3021,12 @@
         95.902% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-30 { animation: target-30 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-30 {
+        0%, 95.792% { opacity: 1; }
+        95.949%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-30 { animation: crater-30 32s linear infinite; opacity: 0; }
       @keyframes crater-30 {
         0%, 95.792% { opacity: 0; }
@@ -2634,33 +3037,33 @@
         .shard-30-0 { animation: shard-30-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-30-0 {
           0%, 95.792% { opacity: 0; transform: translate(0, 0); }
-          95.917% { opacity: 1; transform: translate(-8px, -8px); }
-          96.792% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          95.917% { opacity: 1; transform: translate(-12px, -12px); }
+          96.792% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-30-1 { animation: shard-30-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-30-1 {
           0%, 95.792% { opacity: 0; transform: translate(0, 0); }
-          95.917% { opacity: 1; transform: translate(8px, -8px); }
-          96.792% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          95.917% { opacity: 1; transform: translate(12px, -12px); }
+          96.792% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-30-2 { animation: shard-30-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-30-2 {
           0%, 95.792% { opacity: 0; transform: translate(0, 0); }
-          95.917% { opacity: 1; transform: translate(-8px, 8px); }
-          96.792% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          95.917% { opacity: 1; transform: translate(-12px, 12px); }
+          96.792% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-30-3 { animation: shard-30-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-30-3 {
           0%, 95.792% { opacity: 0; transform: translate(0, 0); }
-          95.917% { opacity: 1; transform: translate(8px, 8px); }
-          96.792% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          95.917% { opacity: 1; transform: translate(12px, 12px); }
+          96.792% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-30 { animation: impact-30 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2684,6 +3087,13 @@
         0%, 91.438% { opacity: 0; }
         94.563%, 97.688% { opacity: 1; }
         97.719%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-30 { animation: clear-frame-30 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-30 {
+        0%, 95.792% { opacity: 0; }
+        95.824%, 98.789% { opacity: 1; }
+        98.821%, 100% { opacity: 0; }
       }
 
       .weapon-frame-30 { animation: weapon-frame-30 32s steps(1, end) infinite; opacity: 0; }
@@ -2723,6 +3133,12 @@
         98.899% { opacity: 0; }
         100% { opacity: 0; }
       }
+      .target-31 { animation: target-31 32s steps(1, end) infinite; opacity: 1; }
+      @keyframes target-31 {
+        0%, 98.789% { opacity: 1; }
+        98.946%, 99.688% { opacity: 0; }
+        100% { opacity: 1; }
+      }
       .crater-31 { animation: crater-31 32s linear infinite; opacity: 0; }
       @keyframes crater-31 {
         0%, 98.789% { opacity: 0; }
@@ -2733,33 +3149,33 @@
         .shard-31-0 { animation: shard-31-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-31-0 {
           0%, 98.789% { opacity: 0; transform: translate(0, 0); }
-          98.914% { opacity: 1; transform: translate(-8px, -8px); }
-          99.789% { opacity: 0; transform: translate(-8px, -8px); }
-          100% { opacity: 0; transform: translate(-8px, -8px); }
+          98.914% { opacity: 1; transform: translate(-12px, -12px); }
+          99.789% { opacity: 0; transform: translate(-12px, -12px); }
+          100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-31-1 { animation: shard-31-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-31-1 {
           0%, 98.789% { opacity: 0; transform: translate(0, 0); }
-          98.914% { opacity: 1; transform: translate(8px, -8px); }
-          99.789% { opacity: 0; transform: translate(8px, -8px); }
-          100% { opacity: 0; transform: translate(8px, -8px); }
+          98.914% { opacity: 1; transform: translate(12px, -12px); }
+          99.789% { opacity: 0; transform: translate(12px, -12px); }
+          100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-31-2 { animation: shard-31-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-31-2 {
           0%, 98.789% { opacity: 0; transform: translate(0, 0); }
-          98.914% { opacity: 1; transform: translate(-8px, 8px); }
-          99.789% { opacity: 0; transform: translate(-8px, 8px); }
-          100% { opacity: 0; transform: translate(-8px, 8px); }
+          98.914% { opacity: 1; transform: translate(-12px, 12px); }
+          99.789% { opacity: 0; transform: translate(-12px, 12px); }
+          100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-31-3 { animation: shard-31-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-31-3 {
           0%, 98.789% { opacity: 0; transform: translate(0, 0); }
-          98.914% { opacity: 1; transform: translate(8px, 8px); }
-          99.789% { opacity: 0; transform: translate(8px, 8px); }
-          100% { opacity: 0; transform: translate(8px, 8px); }
+          98.914% { opacity: 1; transform: translate(12px, 12px); }
+          99.789% { opacity: 0; transform: translate(12px, 12px); }
+          100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-31 { animation: impact-31 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
@@ -2782,6 +3198,13 @@
       @keyframes score-frame-31 {
         0%, 94.563% { opacity: 0; }
         97.688%, 99.969% { opacity: 1; }
+        100.000%, 100% { opacity: 0; }
+      }
+
+      .clear-frame-31 { animation: clear-frame-31 32s steps(1, end) infinite; opacity: 0; }
+      @keyframes clear-frame-31 {
+        0%, 98.789% { opacity: 0; }
+        98.821%, 99.969% { opacity: 1; }
         100.000%, 100% { opacity: 0; }
       }
 
@@ -2913,7 +3336,7 @@
 <line x1="0" y1="306" x2="1000" y2="306" />
 <line x1="0" y1="314" x2="1000" y2="314" /></g>
     <text class="cyan hud" x="28" y="29">ADRIANHHALIM // SECTOR-2026</text>
-    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">625 CONTRIBUTIONS</tspan></text>
+    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">627 CONTRIBUTIONS</tspan></text>
     <text class="score-label" x="555" y="29">SCORE</text>
 <text class="score-frame-0" x="650" y="29" text-anchor="end">00003</text>
 <text class="score-frame-1" x="650" y="29" text-anchor="end">00004</text>
@@ -2952,13 +3375,13 @@
     <line x1="28" y1="42" x2="972" y2="42" stroke="#30363d" />
     <rect x="78" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="78" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-0" x="78" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-0" x="78" y="120" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-0" x="78" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-0-0" x="82" y="124" width="3" height="3" fill="#ffffff" />
-<rect class="shard-0-1" x="82" y="124" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-0-2" x="82" y="124" width="3" height="3" fill="#ffffff" />
-<rect class="shard-0-3" x="82" y="124" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-0-0" x="81.5" y="123.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-0-1" x="81.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-0-2" x="81.5" y="123.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-0-3" x="81.5" y="123.5" width="4" height="4" fill="#ffffff" />
 <rect x="78" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="168" width="11" height="11" rx="2" fill="#161b22" />
@@ -2983,29 +3406,29 @@
 <rect x="126" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="126" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="126" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="126" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-1" x="126" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-1" x="126" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-1" x="126" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-1-0" x="130" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-1-1" x="130" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-1-2" x="130" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-1-3" x="130" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-1-0" x="129.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-1-1" x="129.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-1-2" x="129.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-1-3" x="129.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="142" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="142" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="142" y="120" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="target-31" x="142" y="120" width="11" height="11" rx="2" fill="#39d353" />
 <rect class="destroy-31" x="142" y="120" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-31" x="142" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-31-0" x="146" y="124" width="3" height="3" fill="#ffffff" />
-<rect class="shard-31-1" x="146" y="124" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-31-2" x="146" y="124" width="3" height="3" fill="#ffffff" />
-<rect class="shard-31-3" x="146" y="124" width="3" height="3" fill="#38bdf8" />
-<rect x="142" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="shard-31-0" x="145.5" y="123.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-31-1" x="145.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-31-2" x="145.5" y="123.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-31-3" x="145.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-2" x="142" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect class="destroy-2" x="142" y="136" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-2" x="142" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-2-0" x="146" y="140" width="3" height="3" fill="#ffffff" />
-<rect class="shard-2-1" x="146" y="140" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-2-2" x="146" y="140" width="3" height="3" fill="#ffffff" />
-<rect class="shard-2-3" x="146" y="140" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-2-0" x="145.5" y="139.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-2-1" x="145.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-2-2" x="145.5" y="139.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-2-3" x="145.5" y="139.5" width="4" height="4" fill="#ffffff" />
 <rect x="142" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="142" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="142" y="184" width="11" height="11" rx="2" fill="#161b22" />
@@ -3013,13 +3436,13 @@
 <rect x="158" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="158" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="158" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="158" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-3" x="158" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-3" x="158" y="152" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-3" x="158" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-3-0" x="162" y="156" width="3" height="3" fill="#ffffff" />
-<rect class="shard-3-1" x="162" y="156" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-3-2" x="162" y="156" width="3" height="3" fill="#ffffff" />
-<rect class="shard-3-3" x="162" y="156" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-3-0" x="161.5" y="155.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-3-1" x="161.5" y="155.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-3-2" x="161.5" y="155.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-3-3" x="161.5" y="155.5" width="4" height="4" fill="#ffffff" />
 <rect x="158" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="158" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="174" y="88" width="11" height="11" rx="2" fill="#0e4429" />
@@ -3028,20 +3451,20 @@
 <rect x="174" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="174" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="174" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="174" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-4" x="174" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-4" x="174" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-4" x="174" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-4-0" x="178" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-4-1" x="178" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-4-2" x="178" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-4-3" x="178" y="188" width="3" height="3" fill="#38bdf8" />
-<rect x="190" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="shard-4-0" x="177.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-4-1" x="177.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-4-2" x="177.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-4-3" x="177.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-5" x="190" y="88" width="11" height="11" rx="2" fill="#006d32" />
 <rect class="destroy-5" x="190" y="88" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-5" x="190" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-5-0" x="194" y="92" width="3" height="3" fill="#ffffff" />
-<rect class="shard-5-1" x="194" y="92" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-5-2" x="194" y="92" width="3" height="3" fill="#ffffff" />
-<rect class="shard-5-3" x="194" y="92" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-5-0" x="193.5" y="91.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-5-1" x="193.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-5-2" x="193.5" y="91.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-5-3" x="193.5" y="91.5" width="4" height="4" fill="#ffffff" />
 <rect x="190" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="190" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="190" y="136" width="11" height="11" rx="2" fill="#161b22" />
@@ -3054,21 +3477,21 @@
 <rect x="206" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="206" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="206" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="206" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-6" x="206" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-6" x="206" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-6" x="206" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-6-0" x="210" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-6-1" x="210" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-6-2" x="210" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-6-3" x="210" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-6-0" x="209.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-6-1" x="209.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-6-2" x="209.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-6-3" x="209.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="222" y="88" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="222" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-7" x="222" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-7" x="222" y="104" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-7" x="222" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-7-0" x="226" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-7-1" x="226" y="108" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-7-2" x="226" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-7-3" x="226" y="108" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-7-0" x="225.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-7-1" x="225.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-7-2" x="225.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-7-3" x="225.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="222" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="222" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="222" y="152" width="11" height="11" rx="2" fill="#161b22" />
@@ -3080,21 +3503,21 @@
 <rect x="238" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="238" y="152" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="238" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="238" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-8" x="238" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-8" x="238" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-8" x="238" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-8-0" x="242" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-8-1" x="242" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-8-2" x="242" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-8-3" x="242" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-8-0" x="241.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-8-1" x="241.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-8-2" x="241.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-8-3" x="241.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="254" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="254" y="104" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="target-9" x="254" y="104" width="11" height="11" rx="2" fill="#39d353" />
 <rect class="destroy-9" x="254" y="104" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-9" x="254" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-9-0" x="258" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-9-1" x="258" y="108" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-9-2" x="258" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-9-3" x="258" y="108" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-9-0" x="257.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-9-1" x="257.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-9-2" x="257.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-9-3" x="257.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="254" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="254" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="254" y="152" width="11" height="11" rx="2" fill="#161b22" />
@@ -3103,13 +3526,13 @@
 <rect x="270" y="88" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="270" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="270" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-10" x="270" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-10" x="270" y="136" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-10" x="270" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-10-0" x="274" y="140" width="3" height="3" fill="#ffffff" />
-<rect class="shard-10-1" x="274" y="140" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-10-2" x="274" y="140" width="3" height="3" fill="#ffffff" />
-<rect class="shard-10-3" x="274" y="140" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-10-0" x="273.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-10-1" x="273.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-10-2" x="273.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-10-3" x="273.5" y="139.5" width="4" height="4" fill="#ffffff" />
 <rect x="270" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="184" width="11" height="11" rx="2" fill="#161b22" />
@@ -3121,13 +3544,13 @@
 <rect x="286" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="286" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="302" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-11" x="302" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-11" x="302" y="104" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-11" x="302" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-11-0" x="306" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-11-1" x="306" y="108" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-11-2" x="306" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-11-3" x="306" y="108" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-11-0" x="305.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-11-1" x="305.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-11-2" x="305.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-11-3" x="305.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="302" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="152" width="11" height="11" rx="2" fill="#161b22" />
@@ -3152,26 +3575,26 @@
 <rect x="350" y="120" width="11" height="11" rx="2" fill="#26a641" />
 <rect x="350" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="350" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="350" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-12" x="350" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-12" x="350" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-12" x="350" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-12-0" x="354" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-12-1" x="354" y="172" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-12-2" x="354" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-12-3" x="354" y="172" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-12-0" x="353.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-12-1" x="353.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-12-2" x="353.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-12-3" x="353.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="350" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="366" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="366" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-13" x="366" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-13" x="366" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-13" x="366" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-13-0" x="370" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-13-1" x="370" y="172" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-13-2" x="370" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-13-3" x="370" y="172" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-13-0" x="369.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-13-1" x="369.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-13-2" x="369.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-13-3" x="369.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="366" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="382" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="382" y="104" width="11" height="11" rx="2" fill="#006d32" />
@@ -3179,61 +3602,61 @@
 <rect x="382" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="382" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="382" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="382" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-14" x="382" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-14" x="382" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-14" x="382" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-14-0" x="386" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-14-1" x="386" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-14-2" x="386" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-14-3" x="386" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-14-0" x="385.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-14-1" x="385.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-14-2" x="385.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-14-3" x="385.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="398" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="398" y="104" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="398" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="398" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="398" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="398" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="398" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-15" x="398" y="184" width="11" height="11" rx="2" fill="#006d32" />
 <rect class="destroy-15" x="398" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-15" x="398" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-15-0" x="402" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-15-1" x="402" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-15-2" x="402" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-15-3" x="402" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-15-0" x="401.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-15-1" x="401.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-15-2" x="401.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-15-3" x="401.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="414" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="414" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="414" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="414" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="414" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="414" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="414" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-16" x="414" y="184" width="11" height="11" rx="2" fill="#006d32" />
 <rect class="destroy-16" x="414" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-16" x="414" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-16-0" x="418" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-16-1" x="418" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-16-2" x="418" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-16-3" x="418" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-16-0" x="417.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-16-1" x="417.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-16-2" x="417.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-16-3" x="417.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="430" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="430" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="430" y="120" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="430" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="430" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="430" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-17" x="430" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-17" x="430" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-17" x="430" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-17-0" x="434" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-17-1" x="434" y="172" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-17-2" x="434" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-17-3" x="434" y="172" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-17-0" x="433.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-17-1" x="433.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-17-2" x="433.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-17-3" x="433.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="430" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="446" y="120" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="target-18" x="446" y="120" width="11" height="11" rx="2" fill="#26a641" />
 <rect class="destroy-18" x="446" y="120" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-18" x="446" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-18-0" x="450" y="124" width="3" height="3" fill="#ffffff" />
-<rect class="shard-18-1" x="450" y="124" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-18-2" x="450" y="124" width="3" height="3" fill="#ffffff" />
-<rect class="shard-18-3" x="450" y="124" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-18-0" x="449.5" y="123.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-18-1" x="449.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-18-2" x="449.5" y="123.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-18-3" x="449.5" y="123.5" width="4" height="4" fill="#ffffff" />
 <rect x="446" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="168" width="11" height="11" rx="2" fill="#161b22" />
@@ -3242,13 +3665,13 @@
 <rect x="462" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="462" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="462" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="462" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-19" x="462" y="152" width="11" height="11" rx="2" fill="#006d32" />
 <rect class="destroy-19" x="462" y="152" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-19" x="462" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-19-0" x="466" y="156" width="3" height="3" fill="#ffffff" />
-<rect class="shard-19-1" x="466" y="156" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-19-2" x="466" y="156" width="3" height="3" fill="#ffffff" />
-<rect class="shard-19-3" x="466" y="156" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-19-0" x="465.5" y="155.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-19-1" x="465.5" y="155.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-19-2" x="465.5" y="155.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-19-3" x="465.5" y="155.5" width="4" height="4" fill="#ffffff" />
 <rect x="462" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="462" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="478" y="88" width="11" height="11" rx="2" fill="#0e4429" />
@@ -3257,34 +3680,34 @@
 <rect x="478" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="478" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="478" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="478" y="184" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="target-20" x="478" y="184" width="11" height="11" rx="2" fill="#26a641" />
 <rect class="destroy-20" x="478" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-20" x="478" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-20-0" x="482" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-20-1" x="482" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-20-2" x="482" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-20-3" x="482" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-20-0" x="481.5" y="187.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-20-1" x="481.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-20-2" x="481.5" y="187.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-20-3" x="481.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="494" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="494" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="494" y="120" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="494" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="494" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="494" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-21" x="494" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-21" x="494" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-21" x="494" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-21-0" x="498" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-21-1" x="498" y="172" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-21-2" x="498" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-21-3" x="498" y="172" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-21-0" x="497.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-21-1" x="497.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-21-2" x="497.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-21-3" x="497.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="494" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="510" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="510" y="104" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="target-22" x="510" y="104" width="11" height="11" rx="2" fill="#26a641" />
 <rect class="destroy-22" x="510" y="104" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-22" x="510" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-22-0" x="514" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-22-1" x="514" y="108" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-22-2" x="514" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-22-3" x="514" y="108" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-22-0" x="513.5" y="107.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-22-1" x="513.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-22-2" x="513.5" y="107.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-22-3" x="513.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="510" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="510" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="510" y="152" width="11" height="11" rx="2" fill="#161b22" />
@@ -3296,38 +3719,38 @@
 <rect x="526" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="526" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="526" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="526" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-23" x="526" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-23" x="526" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-23" x="526" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-23-0" x="530" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-23-1" x="530" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-23-2" x="530" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-23-3" x="530" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-23-0" x="529.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-23-1" x="529.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-23-2" x="529.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-23-3" x="529.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="542" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="542" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="542" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="542" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="542" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="542" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-24" x="542" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-24" x="542" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-24" x="542" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-24-0" x="546" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-24-1" x="546" y="172" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-24-2" x="546" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-24-3" x="546" y="172" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-24-0" x="545.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-24-1" x="545.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-24-2" x="545.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-24-3" x="545.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="542" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="558" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="558" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="558" y="120" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="558" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="558" y="152" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="558" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-25" x="558" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-25" x="558" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-25" x="558" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-25-0" x="562" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-25-1" x="562" y="172" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-25-2" x="562" y="172" width="3" height="3" fill="#ffffff" />
-<rect class="shard-25-3" x="562" y="172" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-25-0" x="561.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-25-1" x="561.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-25-2" x="561.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-25-3" x="561.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="558" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="574" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="574" y="104" width="11" height="11" rx="2" fill="#161b22" />
@@ -3353,13 +3776,13 @@
 <rect x="622" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="622" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-26" x="622" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-26" x="622" y="136" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-26" x="622" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-26-0" x="626" y="140" width="3" height="3" fill="#ffffff" />
-<rect class="shard-26-1" x="626" y="140" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-26-2" x="626" y="140" width="3" height="3" fill="#ffffff" />
-<rect class="shard-26-3" x="626" y="140" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-26-0" x="625.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-26-1" x="625.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-26-2" x="625.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-26-3" x="625.5" y="139.5" width="4" height="4" fill="#ffffff" />
 <rect x="622" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="184" width="11" height="11" rx="2" fill="#161b22" />
@@ -3369,26 +3792,26 @@
 <rect x="638" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="638" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="638" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="638" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-27" x="638" y="184" width="11" height="11" rx="2" fill="#006d32" />
 <rect class="destroy-27" x="638" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-27" x="638" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-27-0" x="642" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-27-1" x="642" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-27-2" x="642" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-27-3" x="642" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-27-0" x="641.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-27-1" x="641.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-27-2" x="641.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-27-3" x="641.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="654" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="654" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="654" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="654" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="654" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="654" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="654" y="184" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="target-28" x="654" y="184" width="11" height="11" rx="2" fill="#26a641" />
 <rect class="destroy-28" x="654" y="184" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-28" x="654" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-28-0" x="658" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-28-1" x="658" y="188" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-28-2" x="658" y="188" width="3" height="3" fill="#ffffff" />
-<rect class="shard-28-3" x="658" y="188" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-28-0" x="657.5" y="187.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-28-1" x="657.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-28-2" x="657.5" y="187.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-28-3" x="657.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="670" y="88" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="670" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="670" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3424,20 +3847,20 @@
 <rect x="734" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="734" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="734" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="750" y="88" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="target-29" x="750" y="88" width="11" height="11" rx="2" fill="#39d353" />
 <rect class="destroy-29" x="750" y="88" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-29" x="750" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-29-0" x="754" y="92" width="3" height="3" fill="#ffffff" />
-<rect class="shard-29-1" x="754" y="92" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-29-2" x="754" y="92" width="3" height="3" fill="#ffffff" />
-<rect class="shard-29-3" x="754" y="92" width="3" height="3" fill="#38bdf8" />
-<rect x="750" y="104" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="shard-29-0" x="753.5" y="91.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-29-1" x="753.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-29-2" x="753.5" y="91.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-29-3" x="753.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-30" x="750" y="104" width="11" height="11" rx="2" fill="#39d353" />
 <rect class="destroy-30" x="750" y="104" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-30" x="750" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-30-0" x="754" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-30-1" x="754" y="108" width="3" height="3" fill="#38bdf8" />
-<rect class="shard-30-2" x="754" y="108" width="3" height="3" fill="#ffffff" />
-<rect class="shard-30-3" x="754" y="108" width="3" height="3" fill="#38bdf8" />
+<rect class="shard-30-0" x="753.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-30-1" x="753.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-30-2" x="753.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-30-3" x="753.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="750" y="120" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="750" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="750" y="152" width="11" height="11" rx="2" fill="#26a641" />
@@ -3701,7 +4124,41 @@
     <text class="muted small" x="260" y="319">COMMIT STREAK <tspan class="green">2D</tspan></text>
     <text class="muted small" x="527" y="319">ENERGY</text>
     <rect x="716" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="728" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="740" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="752" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="764" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="776" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="788" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="800" y="309" width="8" height="8" rx="1" fill="#30363d" /><rect x="812" y="309" width="8" height="8" rx="1" fill="#30363d" /><rect x="824" y="309" width="8" height="8" rx="1" fill="#30363d" />
-    <text class="muted small" x="970" y="319" text-anchor="end">SYNCED VIA GITHUB ACTIONS</text>
-    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 356 // LONGEST STREAK 7D</text>
+    <text class="muted small" x="842" y="319">DESTROYED</text>
+    <g><text class="clear-initial" x="970" y="319" text-anchor="end">00/32</text>
+<text class="clear-frame-0" x="970" y="319" text-anchor="end">01/32</text>
+<text class="clear-frame-1" x="970" y="319" text-anchor="end">02/32</text>
+<text class="clear-frame-2" x="970" y="319" text-anchor="end">03/32</text>
+<text class="clear-frame-3" x="970" y="319" text-anchor="end">04/32</text>
+<text class="clear-frame-4" x="970" y="319" text-anchor="end">05/32</text>
+<text class="clear-frame-5" x="970" y="319" text-anchor="end">06/32</text>
+<text class="clear-frame-6" x="970" y="319" text-anchor="end">07/32</text>
+<text class="clear-frame-7" x="970" y="319" text-anchor="end">08/32</text>
+<text class="clear-frame-8" x="970" y="319" text-anchor="end">09/32</text>
+<text class="clear-frame-9" x="970" y="319" text-anchor="end">10/32</text>
+<text class="clear-frame-10" x="970" y="319" text-anchor="end">11/32</text>
+<text class="clear-frame-11" x="970" y="319" text-anchor="end">12/32</text>
+<text class="clear-frame-12" x="970" y="319" text-anchor="end">13/32</text>
+<text class="clear-frame-13" x="970" y="319" text-anchor="end">14/32</text>
+<text class="clear-frame-14" x="970" y="319" text-anchor="end">15/32</text>
+<text class="clear-frame-15" x="970" y="319" text-anchor="end">16/32</text>
+<text class="clear-frame-16" x="970" y="319" text-anchor="end">17/32</text>
+<text class="clear-frame-17" x="970" y="319" text-anchor="end">18/32</text>
+<text class="clear-frame-18" x="970" y="319" text-anchor="end">19/32</text>
+<text class="clear-frame-19" x="970" y="319" text-anchor="end">20/32</text>
+<text class="clear-frame-20" x="970" y="319" text-anchor="end">21/32</text>
+<text class="clear-frame-21" x="970" y="319" text-anchor="end">22/32</text>
+<text class="clear-frame-22" x="970" y="319" text-anchor="end">23/32</text>
+<text class="clear-frame-23" x="970" y="319" text-anchor="end">24/32</text>
+<text class="clear-frame-24" x="970" y="319" text-anchor="end">25/32</text>
+<text class="clear-frame-25" x="970" y="319" text-anchor="end">26/32</text>
+<text class="clear-frame-26" x="970" y="319" text-anchor="end">27/32</text>
+<text class="clear-frame-27" x="970" y="319" text-anchor="end">28/32</text>
+<text class="clear-frame-28" x="970" y="319" text-anchor="end">29/32</text>
+<text class="clear-frame-29" x="970" y="319" text-anchor="end">30/32</text>
+<text class="clear-frame-30" x="970" y="319" text-anchor="end">31/32</text>
+<text class="clear-frame-31" x="970" y="319" text-anchor="end">32/32</text>
+</g>
+    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 358 // LONGEST STREAK 7D</text>
   </g>
 </svg>
