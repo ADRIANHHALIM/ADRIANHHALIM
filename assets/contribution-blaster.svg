@@ -283,74 +283,74 @@
 
     .clear-initial { animation: clear-initial 32s steps(1, end) infinite; opacity: 1; }
     @keyframes clear-initial {
-      0%, 2.042% { opacity: 1; }
-      2.074%, 100% { opacity: 0; }
+      0%, 2.171% { opacity: 1; }
+      2.202%, 100% { opacity: 0; }
     }
 
       .bolt-0 { animation: bolt-0 32s linear infinite; opacity: 0; }
       @keyframes bolt-0 {
         0%, 0.813% { opacity: 0; transform: translateY(0); }
         0.813% { opacity: 1; transform: translateY(0); }
-        2.042% { opacity: 1; transform: translateY(-156px); }
-        2.542%, 100% { opacity: 0; transform: translateY(-156px); }
+        2.171% { opacity: 1; transform: translateY(-172px); }
+        2.671%, 100% { opacity: 0; transform: translateY(-172px); }
       }
       .destroy-0 { animation: destroy-0 32s steps(1, end) infinite; opacity: 0; }
       @keyframes destroy-0 {
-        0%, 1.980% { opacity: 0; }
-        2.042% { opacity: 1; }
-        2.152% { opacity: 0; }
+        0%, 2.108% { opacity: 0; }
+        2.171% { opacity: 1; }
+        2.280% { opacity: 0; }
         100% { opacity: 0; }
       }
       .target-0 { animation: target-0 32s steps(1, end) infinite; opacity: 1; }
       @keyframes target-0 {
-        0%, 2.042% { opacity: 1; }
-        2.199%, 99.688% { opacity: 0; }
+        0%, 2.171% { opacity: 1; }
+        2.327%, 99.688% { opacity: 0; }
         100% { opacity: 1; }
       }
       .crater-0 { animation: crater-0 32s linear infinite; opacity: 0; }
       @keyframes crater-0 {
-        0%, 2.042% { opacity: 0; }
-        2.199%, 99.688% { opacity: 0.25; }
+        0%, 2.171% { opacity: 0; }
+        2.327%, 99.688% { opacity: 0.25; }
         100% { opacity: 0; }
       }
 
         .shard-0-0 { animation: shard-0-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-0 {
-          0%, 2.042% { opacity: 0; transform: translate(0, 0); }
-          2.167% { opacity: 1; transform: translate(-12px, -12px); }
-          3.042% { opacity: 0; transform: translate(-12px, -12px); }
+          0%, 2.171% { opacity: 0; transform: translate(0, 0); }
+          2.296% { opacity: 1; transform: translate(-12px, -12px); }
+          3.171% { opacity: 0; transform: translate(-12px, -12px); }
           100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-0-1 { animation: shard-0-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-1 {
-          0%, 2.042% { opacity: 0; transform: translate(0, 0); }
-          2.167% { opacity: 1; transform: translate(12px, -12px); }
-          3.042% { opacity: 0; transform: translate(12px, -12px); }
+          0%, 2.171% { opacity: 0; transform: translate(0, 0); }
+          2.296% { opacity: 1; transform: translate(12px, -12px); }
+          3.171% { opacity: 0; transform: translate(12px, -12px); }
           100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-0-2 { animation: shard-0-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-2 {
-          0%, 2.042% { opacity: 0; transform: translate(0, 0); }
-          2.167% { opacity: 1; transform: translate(-12px, 12px); }
-          3.042% { opacity: 0; transform: translate(-12px, 12px); }
+          0%, 2.171% { opacity: 0; transform: translate(0, 0); }
+          2.296% { opacity: 1; transform: translate(-12px, 12px); }
+          3.171% { opacity: 0; transform: translate(-12px, 12px); }
           100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-0-3 { animation: shard-0-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-0-3 {
-          0%, 2.042% { opacity: 0; transform: translate(0, 0); }
-          2.167% { opacity: 1; transform: translate(12px, 12px); }
-          3.042% { opacity: 0; transform: translate(12px, 12px); }
+          0%, 2.171% { opacity: 0; transform: translate(0, 0); }
+          2.296% { opacity: 1; transform: translate(12px, 12px); }
+          3.171% { opacity: 0; transform: translate(12px, 12px); }
           100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-0 { animation: impact-0 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
       @keyframes impact-0 {
-        0%, 2.042% { opacity: 0; transform: scale(0.2); }
-        2.167% { opacity: 1; transform: scale(1); }
-        3.136% { opacity: 0; transform: scale(2.4); }
+        0%, 2.171% { opacity: 0; transform: scale(0.2); }
+        2.296% { opacity: 1; transform: scale(1); }
+        3.264% { opacity: 0; transform: scale(2.4); }
         100% { opacity: 0; transform: scale(2.4); }
       }
 
@@ -363,8 +363,8 @@
 
       .clear-frame-0 { animation: clear-frame-0 32s steps(1, end) infinite; opacity: 0; }
       @keyframes clear-frame-0 {
-        0%, 2.042% { opacity: 0; }
-        2.074%, 4.526% { opacity: 1; }
+        0%, 2.171% { opacity: 0; }
+        2.202%, 4.526% { opacity: 1; }
         4.558%, 100% { opacity: 0; }
       }
 
@@ -3336,7 +3336,7 @@
 <line x1="0" y1="306" x2="1000" y2="306" />
 <line x1="0" y1="314" x2="1000" y2="314" /></g>
     <text class="cyan hud" x="28" y="29">ADRIANHHALIM // SECTOR-2026</text>
-    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">640 CONTRIBUTIONS</tspan></text>
+    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">647 CONTRIBUTIONS</tspan></text>
     <text class="score-label" x="555" y="29">SCORE</text>
 <text class="score-frame-0" x="650" y="29" text-anchor="end">00003</text>
 <text class="score-frame-1" x="650" y="29" text-anchor="end">00004</text>
@@ -3370,21 +3370,20 @@
 <text class="score-frame-29" x="650" y="29" text-anchor="end">00188</text>
 <text class="score-frame-30" x="650" y="29" text-anchor="end">00210</text>
 <text class="score-frame-31" x="650" y="29" text-anchor="end">00244</text>
-    <text class="muted small" x="786" y="29">STREAK <tspan class="cyan">3/7</tspan></text>
+    <text class="muted small" x="786" y="29">STREAK <tspan class="cyan">4/7</tspan></text>
     <text class="muted small" x="955" y="29" text-anchor="end">TARGETS <tspan class="green">78</tspan></text>
     <line x1="28" y1="42" x2="972" y2="42" stroke="#30363d" />
-    <rect x="78" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-0" x="78" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-0" x="78" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-0" x="78" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-0-0" x="81.5" y="107.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-0-1" x="81.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-0-2" x="81.5" y="107.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-0-3" x="81.5" y="107.5" width="4" height="4" fill="#ffffff" />
+    <rect class="target-0" x="78" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-0" x="78" y="88" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-0" x="78" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-0-0" x="81.5" y="91.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-0-1" x="81.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-0-2" x="81.5" y="91.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-0-3" x="81.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect x="78" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="78" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3930,9 +3929,10 @@
 <rect x="894" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="910" y="88" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="910" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="910" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="910" y="120" width="11" height="11" rx="2" fill="#26a641" />
+<rect x="910" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 
-    <circle class="impact-0" cx="83.5" cy="109.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+    <circle class="impact-0" cx="83.5" cy="93.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-1" cx="131.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-2" cx="147.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-3" cx="163.5" cy="157.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
@@ -4121,7 +4121,7 @@
 <text class="weapon-frame-30" x="103" y="319">TWIN PLASMA</text>
 <text class="weapon-frame-31" x="103" y="319">TWIN PLASMA</text>
 </g>
-    <text class="muted small" x="260" y="319">COMMIT STREAK <tspan class="green">3D</tspan></text>
+    <text class="muted small" x="260" y="319">COMMIT STREAK <tspan class="green">4D</tspan></text>
     <text class="muted small" x="527" y="319">ENERGY</text>
     <rect x="716" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="728" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="740" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="752" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="764" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="776" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="788" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="800" y="309" width="8" height="8" rx="1" fill="#30363d" /><rect x="812" y="309" width="8" height="8" rx="1" fill="#30363d" /><rect x="824" y="309" width="8" height="8" rx="1" fill="#30363d" />
     <text class="muted small" x="842" y="319">DESTROYED</text>
@@ -4159,6 +4159,6 @@
 <text class="clear-frame-30" x="970" y="319" text-anchor="end">31/32</text>
 <text class="clear-frame-31" x="970" y="319" text-anchor="end">32/32</text>
 </g>
-    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 362 // LONGEST STREAK 7D</text>
+    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 369 // LONGEST STREAK 7D</text>
   </g>
 </svg>
