@@ -87,8 +87,7 @@ Full-Stack Software Engineer with 3+ years of experience shipping enterprise web
 ### GitHub Telemetry
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ADRIANHHALIM&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=39D353&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ADRIANHHALIM&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Top Languages" />
+  <img src="./assets/telemetry-card.svg" alt="GitHub Stats and Top Languages" width="100%" />
 </div>
 
 <div align="center">
