@@ -17,136 +17,136 @@
     .stars-fast { animation: starDrift 8s linear infinite; }
     @keyframes starDrift { from { transform: translateY(0); } to { transform: translateY(248px); } }
     .ship { animation: shipMove 32s linear infinite; }
-    @keyframes shipMove { 0% { transform: translateX(131.5px); }
+    @keyframes shipMove { 0% { transform: translateX(115.5px); }
 
-      0.000% { transform: translateX(131.5px); }
-      0.688% { transform: translateX(131.5px); }
-    3.063% { transform: translateX(147.5px); }
+      0.000% { transform: translateX(115.5px); }
+      0.688% { transform: translateX(115.5px); }
+    3.063% { transform: translateX(131.5px); }
 
-      3.125% { transform: translateX(147.5px); }
-      3.813% { transform: translateX(147.5px); }
-    6.188% { transform: translateX(163.5px); }
+      3.125% { transform: translateX(131.5px); }
+      3.813% { transform: translateX(131.5px); }
+    6.188% { transform: translateX(147.5px); }
 
-      6.250% { transform: translateX(163.5px); }
-      6.937% { transform: translateX(163.5px); }
-    9.313% { transform: translateX(179.5px); }
+      6.250% { transform: translateX(147.5px); }
+      6.937% { transform: translateX(147.5px); }
+    9.313% { transform: translateX(163.5px); }
 
-      9.375% { transform: translateX(179.5px); }
-      10.063% { transform: translateX(179.5px); }
-    12.438% { transform: translateX(195.5px); }
+      9.375% { transform: translateX(163.5px); }
+      10.063% { transform: translateX(163.5px); }
+    12.438% { transform: translateX(179.5px); }
 
-      12.500% { transform: translateX(195.5px); }
-      13.188% { transform: translateX(195.5px); }
-    15.563% { transform: translateX(211.5px); }
+      12.500% { transform: translateX(179.5px); }
+      13.188% { transform: translateX(179.5px); }
+    15.563% { transform: translateX(195.5px); }
 
-      15.625% { transform: translateX(211.5px); }
-      16.313% { transform: translateX(211.5px); }
-    18.688% { transform: translateX(227.5px); }
+      15.625% { transform: translateX(195.5px); }
+      16.313% { transform: translateX(195.5px); }
+    18.688% { transform: translateX(211.5px); }
 
-      18.750% { transform: translateX(227.5px); }
-      19.438% { transform: translateX(227.5px); }
-    21.813% { transform: translateX(243.5px); }
+      18.750% { transform: translateX(211.5px); }
+      19.438% { transform: translateX(211.5px); }
+    21.813% { transform: translateX(227.5px); }
 
-      21.875% { transform: translateX(243.5px); }
-      22.563% { transform: translateX(243.5px); }
-    24.938% { transform: translateX(259.5px); }
+      21.875% { transform: translateX(227.5px); }
+      22.563% { transform: translateX(227.5px); }
+    24.938% { transform: translateX(243.5px); }
 
-      25.000% { transform: translateX(259.5px); }
-      25.688% { transform: translateX(259.5px); }
-    28.063% { transform: translateX(275.5px); }
+      25.000% { transform: translateX(243.5px); }
+      25.688% { transform: translateX(243.5px); }
+    28.063% { transform: translateX(259.5px); }
 
-      28.125% { transform: translateX(275.5px); }
-      28.813% { transform: translateX(275.5px); }
-    31.188% { transform: translateX(307.5px); }
+      28.125% { transform: translateX(259.5px); }
+      28.813% { transform: translateX(259.5px); }
+    31.188% { transform: translateX(291.5px); }
 
-      31.250% { transform: translateX(307.5px); }
-      31.938% { transform: translateX(307.5px); }
-    34.313% { transform: translateX(355.5px); }
+      31.250% { transform: translateX(291.5px); }
+      31.938% { transform: translateX(291.5px); }
+    34.313% { transform: translateX(339.5px); }
 
-      34.375% { transform: translateX(355.5px); }
-      35.063% { transform: translateX(355.5px); }
-    37.438% { transform: translateX(371.5px); }
+      34.375% { transform: translateX(339.5px); }
+      35.063% { transform: translateX(339.5px); }
+    37.438% { transform: translateX(355.5px); }
 
-      37.500% { transform: translateX(371.5px); }
-      38.188% { transform: translateX(371.5px); }
-    40.563% { transform: translateX(387.5px); }
+      37.500% { transform: translateX(355.5px); }
+      38.188% { transform: translateX(355.5px); }
+    40.563% { transform: translateX(371.5px); }
 
-      40.625% { transform: translateX(387.5px); }
-      41.313% { transform: translateX(387.5px); }
-    43.688% { transform: translateX(403.5px); }
+      40.625% { transform: translateX(371.5px); }
+      41.313% { transform: translateX(371.5px); }
+    43.688% { transform: translateX(387.5px); }
 
-      43.750% { transform: translateX(403.5px); }
-      44.438% { transform: translateX(403.5px); }
-    46.813% { transform: translateX(419.5px); }
+      43.750% { transform: translateX(387.5px); }
+      44.438% { transform: translateX(387.5px); }
+    46.813% { transform: translateX(403.5px); }
 
-      46.875% { transform: translateX(419.5px); }
-      47.563% { transform: translateX(419.5px); }
-    49.938% { transform: translateX(435.5px); }
+      46.875% { transform: translateX(403.5px); }
+      47.563% { transform: translateX(403.5px); }
+    49.938% { transform: translateX(419.5px); }
 
-      50.000% { transform: translateX(435.5px); }
-      50.688% { transform: translateX(435.5px); }
-    53.063% { transform: translateX(451.5px); }
+      50.000% { transform: translateX(419.5px); }
+      50.688% { transform: translateX(419.5px); }
+    53.063% { transform: translateX(435.5px); }
 
-      53.125% { transform: translateX(451.5px); }
-      53.813% { transform: translateX(451.5px); }
-    56.188% { transform: translateX(467.5px); }
+      53.125% { transform: translateX(435.5px); }
+      53.813% { transform: translateX(435.5px); }
+    56.188% { transform: translateX(451.5px); }
 
-      56.250% { transform: translateX(467.5px); }
-      56.938% { transform: translateX(467.5px); }
-    59.313% { transform: translateX(483.5px); }
+      56.250% { transform: translateX(451.5px); }
+      56.938% { transform: translateX(451.5px); }
+    59.313% { transform: translateX(467.5px); }
 
-      59.375% { transform: translateX(483.5px); }
-      60.063% { transform: translateX(483.5px); }
-    62.438% { transform: translateX(499.5px); }
+      59.375% { transform: translateX(467.5px); }
+      60.063% { transform: translateX(467.5px); }
+    62.438% { transform: translateX(483.5px); }
 
-      62.500% { transform: translateX(499.5px); }
-      63.188% { transform: translateX(499.5px); }
-    65.563% { transform: translateX(515.5px); }
+      62.500% { transform: translateX(483.5px); }
+      63.188% { transform: translateX(483.5px); }
+    65.563% { transform: translateX(499.5px); }
 
-      65.625% { transform: translateX(515.5px); }
-      66.313% { transform: translateX(515.5px); }
-    68.688% { transform: translateX(531.5px); }
+      65.625% { transform: translateX(499.5px); }
+      66.313% { transform: translateX(499.5px); }
+    68.688% { transform: translateX(515.5px); }
 
-      68.750% { transform: translateX(531.5px); }
-      69.438% { transform: translateX(531.5px); }
-    71.813% { transform: translateX(547.5px); }
+      68.750% { transform: translateX(515.5px); }
+      69.438% { transform: translateX(515.5px); }
+    71.813% { transform: translateX(531.5px); }
 
-      71.875% { transform: translateX(547.5px); }
-      72.563% { transform: translateX(547.5px); }
-    74.938% { transform: translateX(563.5px); }
+      71.875% { transform: translateX(531.5px); }
+      72.563% { transform: translateX(531.5px); }
+    74.938% { transform: translateX(547.5px); }
 
-      75.000% { transform: translateX(563.5px); }
-      75.688% { transform: translateX(563.5px); }
-    78.063% { transform: translateX(627.5px); }
+      75.000% { transform: translateX(547.5px); }
+      75.688% { transform: translateX(547.5px); }
+    78.063% { transform: translateX(611.5px); }
 
-      78.125% { transform: translateX(627.5px); }
-      78.813% { transform: translateX(627.5px); }
-    81.188% { transform: translateX(643.5px); }
+      78.125% { transform: translateX(611.5px); }
+      78.813% { transform: translateX(611.5px); }
+    81.188% { transform: translateX(627.5px); }
 
-      81.250% { transform: translateX(643.5px); }
-      81.938% { transform: translateX(643.5px); }
-    84.313% { transform: translateX(915.5px); }
+      81.250% { transform: translateX(627.5px); }
+      81.938% { transform: translateX(627.5px); }
+    84.313% { transform: translateX(899.5px); }
 
-      84.375% { transform: translateX(915.5px); }
-      85.063% { transform: translateX(915.5px); }
-    87.438% { transform: translateX(755.5px); }
+      84.375% { transform: translateX(899.5px); }
+      85.063% { transform: translateX(899.5px); }
+    87.438% { transform: translateX(739.5px); }
 
-      87.500% { transform: translateX(755.5px); }
-      88.188% { transform: translateX(755.5px); }
-    90.563% { transform: translateX(147.5px); }
+      87.500% { transform: translateX(739.5px); }
+      88.188% { transform: translateX(739.5px); }
+    90.563% { transform: translateX(131.5px); }
 
-      90.625% { transform: translateX(147.5px); }
-      91.313% { transform: translateX(147.5px); }
-    93.688% { transform: translateX(915.5px); }
+      90.625% { transform: translateX(131.5px); }
+      91.313% { transform: translateX(131.5px); }
+    93.688% { transform: translateX(899.5px); }
 
-      93.750% { transform: translateX(915.5px); }
-      94.438% { transform: translateX(915.5px); }
-    96.813% { transform: translateX(915.5px); }
+      93.750% { transform: translateX(899.5px); }
+      94.438% { transform: translateX(899.5px); }
+    96.813% { transform: translateX(899.5px); }
 
-      96.875% { transform: translateX(915.5px); }
-      97.563% { transform: translateX(915.5px); }
-    99.938% { transform: translateX(131.5px); }
-100% { transform: translateX(131.5px); } }
+      96.875% { transform: translateX(899.5px); }
+      97.563% { transform: translateX(899.5px); }
+    99.938% { transform: translateX(115.5px); }
+100% { transform: translateX(115.5px); } }
     .ship-core { animation: recoil 32s ease-out infinite; }
     @keyframes recoil { 0%, 100% { transform: translateY(0); }
 
@@ -3363,7 +3363,7 @@
 <line x1="0" y1="306" x2="1000" y2="306" />
 <line x1="0" y1="314" x2="1000" y2="314" /></g>
     <text class="cyan hud" x="28" y="29">ADRIANHHALIM // SECTOR-2026</text>
-    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">793 CONTRIBUTIONS</tspan></text>
+    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">799 CONTRIBUTIONS</tspan></text>
     <text class="score-label" x="555" y="29">SCORE</text>
 <text class="score-frame-0" x="650" y="29" text-anchor="end">00001</text>
 <text class="score-frame-1" x="650" y="29" text-anchor="end">00010</text>
@@ -3397,11 +3397,16 @@
 <text class="score-frame-29" x="650" y="29" text-anchor="end">00228</text>
 <text class="score-frame-30" x="650" y="29" text-anchor="end">00289</text>
 <text class="score-frame-31" x="650" y="29" text-anchor="end">00354</text>
-    <text class="muted small" x="786" y="29">STREAK <tspan class="cyan">7/7</tspan></text>
+    <text class="muted small" x="786" y="29">STREAK <tspan class="cyan">8/8</tspan></text>
     <text class="muted small" x="955" y="29" text-anchor="end">TARGETS <tspan class="green">179</tspan></text>
     <line x1="28" y1="42" x2="972" y2="42" stroke="#30363d" />
     <rect x="78" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="78" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="78" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="78" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="78" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="78" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3412,161 +3417,161 @@
 <rect x="110" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="110" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="110" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="110" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="110" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="110" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="110" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="110" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="126" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="126" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="126" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="126" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-0" x="110" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-0" x="110" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-0" x="110" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-0-0" x="113.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-0-1" x="113.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-0-2" x="113.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-0-3" x="113.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="126" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="126" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-29" x="126" y="120" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="destroy-29" x="126" y="120" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-29" x="126" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-29-0" x="129.5" y="123.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-29-1" x="129.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-29-2" x="129.5" y="123.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-29-3" x="129.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-1" x="126" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="destroy-1" x="126" y="136" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-1" x="126" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-1-0" x="129.5" y="139.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-1-1" x="129.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-1-2" x="129.5" y="139.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-1-3" x="129.5" y="139.5" width="4" height="4" fill="#ffffff" />
 <rect x="126" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="126" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-0" x="126" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-0" x="126" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-0" x="126" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-0-0" x="129.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-0-1" x="129.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-0-2" x="129.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-0-3" x="129.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect x="142" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="126" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="142" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="142" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="target-29" x="142" y="120" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-29" x="142" y="120" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-29" x="142" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-29-0" x="145.5" y="123.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-29-1" x="145.5" y="123.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-29-2" x="145.5" y="123.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-29-3" x="145.5" y="123.5" width="4" height="4" fill="#ffffff" />
-<rect class="target-1" x="142" y="136" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="destroy-1" x="142" y="136" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-1" x="142" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-1-0" x="145.5" y="139.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-1-1" x="145.5" y="139.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-1-2" x="145.5" y="139.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-1-3" x="145.5" y="139.5" width="4" height="4" fill="#ffffff" />
-<rect x="142" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="142" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="142" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-2" x="142" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-2" x="142" y="152" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-2" x="142" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-2-0" x="145.5" y="155.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-2-1" x="145.5" y="155.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-2-2" x="145.5" y="155.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-2-3" x="145.5" y="155.5" width="4" height="4" fill="#ffffff" />
 <rect x="142" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="142" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="158" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="158" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="158" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="158" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="158" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="158" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="158" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="target-2" x="158" y="152" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-2" x="158" y="152" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-2" x="158" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-2-0" x="161.5" y="155.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-2-1" x="161.5" y="155.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-2-2" x="161.5" y="155.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-2-3" x="161.5" y="155.5" width="4" height="4" fill="#ffffff" />
-<rect x="158" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="158" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="174" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="158" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="158" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-3" x="158" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-3" x="158" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-3" x="158" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-3-0" x="161.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-3-1" x="161.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-3-2" x="161.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-3-3" x="161.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-4" x="174" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="destroy-4" x="174" y="88" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-4" x="174" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-4-0" x="177.5" y="91.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-4-1" x="177.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-4-2" x="177.5" y="91.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-4-3" x="177.5" y="91.5" width="4" height="4" fill="#ffffff" />
 <rect x="174" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="174" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="174" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="174" y="152" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="174" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="target-3" x="174" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-3" x="174" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-3" x="174" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-3-0" x="177.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-3-1" x="177.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-3-2" x="177.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-3-3" x="177.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="target-4" x="190" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="destroy-4" x="190" y="88" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-4" x="190" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-4-0" x="193.5" y="91.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-4-1" x="193.5" y="91.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-4-2" x="193.5" y="91.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-4-3" x="193.5" y="91.5" width="4" height="4" fill="#ffffff" />
+<rect x="174" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="174" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="174" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="174" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="190" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="190" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="190" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="190" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="190" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="190" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="190" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="206" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="206" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="190" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="190" y="168" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-5" x="190" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-5" x="190" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-5" x="190" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-5-0" x="193.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-5-1" x="193.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-5-2" x="193.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-5-3" x="193.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="206" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-6" x="206" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-6" x="206" y="104" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-6" x="206" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-6-0" x="209.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-6-1" x="209.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-6-2" x="209.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-6-3" x="209.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="206" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="206" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="206" y="152" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="206" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-5" x="206" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-5" x="206" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-5" x="206" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-5-0" x="209.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-5-1" x="209.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-5-2" x="209.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-5-3" x="209.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect x="222" y="88" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="target-6" x="222" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-6" x="222" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-6" x="222" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-6-0" x="225.5" y="107.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-6-1" x="225.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-6-2" x="225.5" y="107.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-6-3" x="225.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect x="222" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="206" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="206" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="206" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="222" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="222" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="222" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="222" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="222" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="222" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="222" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="238" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="238" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="238" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="222" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="222" y="168" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-7" x="222" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-7" x="222" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-7" x="222" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-7-0" x="225.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-7-1" x="225.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-7-2" x="225.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-7-3" x="225.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="238" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-8" x="238" y="104" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="destroy-8" x="238" y="104" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-8" x="238" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-8-0" x="241.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-8-1" x="241.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-8-2" x="241.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-8-3" x="241.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="238" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="238" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="238" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="238" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-7" x="238" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-7" x="238" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-7" x="238" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-7-0" x="241.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-7-1" x="241.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-7-2" x="241.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-7-3" x="241.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="238" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="238" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="238" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="254" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-8" x="254" y="104" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-8" x="254" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-8" x="254" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-8-0" x="257.5" y="107.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-8-1" x="257.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-8-2" x="257.5" y="107.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-8-3" x="257.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="254" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="254" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="254" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-9" x="254" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-9" x="254" y="136" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-9" x="254" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-9-0" x="257.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-9-1" x="257.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-9-2" x="257.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-9-3" x="257.5" y="139.5" width="4" height="4" fill="#ffffff" />
 <rect x="254" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="254" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="254" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="270" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="270" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-9" x="270" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-9" x="270" y="136" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-9" x="270" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-9-0" x="273.5" y="139.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-9-1" x="273.5" y="139.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-9-2" x="273.5" y="139.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-9-3" x="273.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect x="270" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="270" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="286" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="286" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-10" x="286" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-10" x="286" y="104" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-10" x="286" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-10-0" x="289.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-10-1" x="289.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-10-2" x="289.5" y="107.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-10-3" x="289.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="286" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="286" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="286" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="286" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="286" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-10" x="302" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-10" x="302" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-10" x="302" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-10-0" x="305.5" y="107.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-10-1" x="305.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-10-2" x="305.5" y="107.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-10-3" x="305.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="302" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="302" y="152" width="11" height="11" rx="2" fill="#161b22" />
@@ -3580,193 +3585,193 @@
 <rect x="318" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="318" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="334" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="334" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="334" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="334" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="334" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="334" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="334" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="334" y="120" width="11" height="11" rx="2" fill="#26a641" />
+<rect x="334" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="334" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-11" x="334" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-11" x="334" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-11" x="334" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-11-0" x="337.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-11-1" x="337.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-11-2" x="337.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-11-3" x="337.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="334" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="350" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="350" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="350" y="120" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="350" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="350" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-11" x="350" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-11" x="350" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-11" x="350" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-11-0" x="353.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-11-1" x="353.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-11-2" x="353.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-11-3" x="353.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="350" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="350" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="350" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="350" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-12" x="350" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-12" x="350" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-12" x="350" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-12-0" x="353.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-12-1" x="353.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-12-2" x="353.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-12-3" x="353.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="350" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="366" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="366" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="366" y="104" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="366" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="366" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-12" x="366" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-12" x="366" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-12" x="366" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-12-0" x="369.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-12-1" x="369.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-12-2" x="369.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-12-3" x="369.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect x="366" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="382" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="366" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-13" x="366" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-13" x="366" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-13" x="366" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-13-0" x="369.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-13-1" x="369.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-13-2" x="369.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-13-3" x="369.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="382" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="382" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="382" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="382" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="382" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="382" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="382" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="382" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-13" x="382" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-13" x="382" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-13" x="382" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-13-0" x="385.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-13-1" x="385.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-13-2" x="385.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-13-3" x="385.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="382" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-14" x="382" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="destroy-14" x="382" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-14" x="382" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-14-0" x="385.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-14-1" x="385.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-14-2" x="385.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-14-3" x="385.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="398" y="88" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="398" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="398" y="120" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="398" y="136" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="398" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="398" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="target-14" x="398" y="184" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="destroy-14" x="398" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-14" x="398" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-14-0" x="401.5" y="187.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-14-1" x="401.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-14-2" x="401.5" y="187.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-14-3" x="401.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="398" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="398" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="398" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="398" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="398" y="168" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-15" x="398" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="destroy-15" x="398" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-15" x="398" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-15-0" x="401.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-15-1" x="401.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-15-2" x="401.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-15-3" x="401.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="414" y="88" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="414" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="414" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="414" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="414" y="152" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="414" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-15" x="414" y="184" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="destroy-15" x="414" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-15" x="414" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-15-0" x="417.5" y="187.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-15-1" x="417.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-15-2" x="417.5" y="187.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-15-3" x="417.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect x="430" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="414" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="414" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="414" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="414" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-16" x="414" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-16" x="414" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-16" x="414" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-16-0" x="417.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-16-1" x="417.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-16-2" x="417.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-16-3" x="417.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="414" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="430" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="430" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="430" y="120" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="430" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="430" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-16" x="430" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-16" x="430" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-16" x="430" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-16-0" x="433.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-16-1" x="433.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-16-2" x="433.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-16-3" x="433.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-17" x="430" y="120" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="destroy-17" x="430" y="120" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-17" x="430" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-17-0" x="433.5" y="123.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-17-1" x="433.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-17-2" x="433.5" y="123.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-17-3" x="433.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect x="430" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="430" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="430" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="430" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-17" x="446" y="120" width="11" height="11" rx="2" fill="#26a641" />
-<rect class="destroy-17" x="446" y="120" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-17" x="446" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-17-0" x="449.5" y="123.5" width="4" height="4" fill="#26a641" />
-<rect class="shard-17-1" x="449.5" y="123.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-17-2" x="449.5" y="123.5" width="4" height="4" fill="#26a641" />
-<rect class="shard-17-3" x="449.5" y="123.5" width="4" height="4" fill="#ffffff" />
+<rect x="446" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="446" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="446" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-18" x="446" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="destroy-18" x="446" y="152" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-18" x="446" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-18-0" x="449.5" y="155.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-18-1" x="449.5" y="155.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-18-2" x="449.5" y="155.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-18-3" x="449.5" y="155.5" width="4" height="4" fill="#ffffff" />
 <rect x="446" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="446" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="462" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="462" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="462" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="462" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="462" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="462" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="462" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-18" x="462" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="destroy-18" x="462" y="152" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-18" x="462" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-18-0" x="465.5" y="155.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-18-1" x="465.5" y="155.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-18-2" x="465.5" y="155.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-18-3" x="465.5" y="155.5" width="4" height="4" fill="#ffffff" />
-<rect x="462" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="462" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="478" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="462" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="462" y="168" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-19" x="462" y="184" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="destroy-19" x="462" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-19" x="462" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-19-0" x="465.5" y="187.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-19-1" x="465.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-19-2" x="465.5" y="187.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-19-3" x="465.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="478" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="478" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="478" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="478" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="478" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="478" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="478" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="478" y="168" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-19" x="478" y="184" width="11" height="11" rx="2" fill="#26a641" />
-<rect class="destroy-19" x="478" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-19" x="478" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-19-0" x="481.5" y="187.5" width="4" height="4" fill="#26a641" />
-<rect class="shard-19-1" x="481.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-19-2" x="481.5" y="187.5" width="4" height="4" fill="#26a641" />
-<rect class="shard-19-3" x="481.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect x="494" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="494" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="494" y="120" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="494" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-20" x="478" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-20" x="478" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-20" x="478" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-20-0" x="481.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-20-1" x="481.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-20-2" x="481.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-20-3" x="481.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="478" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="494" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-21" x="494" y="104" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="destroy-21" x="494" y="104" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-21" x="494" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-21-0" x="497.5" y="107.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-21-1" x="497.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-21-2" x="497.5" y="107.5" width="4" height="4" fill="#26a641" />
+<rect class="shard-21-3" x="497.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="494" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="494" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="494" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-20" x="494" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-20" x="494" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-20" x="494" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-20-0" x="497.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-20-1" x="497.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-20-2" x="497.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-20-3" x="497.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="494" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="494" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="510" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="target-21" x="510" y="104" width="11" height="11" rx="2" fill="#26a641" />
-<rect class="destroy-21" x="510" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-21" x="510" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-21-0" x="513.5" y="107.5" width="4" height="4" fill="#26a641" />
-<rect class="shard-21-1" x="513.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-21-2" x="513.5" y="107.5" width="4" height="4" fill="#26a641" />
-<rect class="shard-21-3" x="513.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="510" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="510" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="510" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="510" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="510" y="136" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="510" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="510" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="510" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="526" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-22" x="510" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-22" x="510" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-22" x="510" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-22-0" x="513.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-22-1" x="513.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-22-2" x="513.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-22-3" x="513.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="526" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="526" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="526" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="526" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="526" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="526" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="526" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-22" x="526" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-22" x="526" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-22" x="526" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-22-0" x="529.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-22-1" x="529.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-22-2" x="529.5" y="187.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-22-3" x="529.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-23" x="526" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-23" x="526" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-23" x="526" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-23-0" x="529.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-23-1" x="529.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-23-2" x="529.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-23-3" x="529.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="526" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="542" y="88" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="542" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="542" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="542" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="542" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-23" x="542" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-23" x="542" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-23" x="542" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-23-0" x="545.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-23-1" x="545.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-23-2" x="545.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-23-3" x="545.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="542" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="542" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="542" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="542" y="152" width="11" height="11" rx="2" fill="#26a641" />
+<rect class="target-24" x="542" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-24" x="542" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-24" x="542" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-24-0" x="545.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-24-1" x="545.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-24-2" x="545.5" y="171.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-24-3" x="545.5" y="171.5" width="4" height="4" fill="#ffffff" />
 <rect x="542" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="558" y="88" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="558" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="558" y="120" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="558" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="558" y="152" width="11" height="11" rx="2" fill="#26a641" />
-<rect class="target-24" x="558" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-24" x="558" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-24" x="558" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-24-0" x="561.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-24-1" x="561.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-24-2" x="561.5" y="171.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-24-3" x="561.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect x="558" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="558" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="558" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="558" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="558" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="558" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="558" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="574" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="574" y="104" width="11" height="11" rx="2" fill="#161b22" />
@@ -3785,57 +3790,57 @@
 <rect x="606" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="606" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="606" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="606" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="target-25" x="606" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-25" x="606" y="136" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-25" x="606" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-25-0" x="609.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-25-1" x="609.5" y="139.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-25-2" x="609.5" y="139.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-25-3" x="609.5" y="139.5" width="4" height="4" fill="#ffffff" />
 <rect x="606" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="606" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="606" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="622" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="622" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-25" x="622" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="destroy-25" x="622" y="136" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-25" x="622" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-25-0" x="625.5" y="139.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-25-1" x="625.5" y="139.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-25-2" x="625.5" y="139.5" width="4" height="4" fill="#0e4429" />
-<rect class="shard-25-3" x="625.5" y="139.5" width="4" height="4" fill="#ffffff" />
-<rect x="622" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="622" y="104" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="622" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="622" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="622" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="622" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="622" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="638" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="638" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="638" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="target-26" x="622" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect class="destroy-26" x="622" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-26" x="622" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-26-0" x="625.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-26-1" x="625.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-26-2" x="625.5" y="187.5" width="4" height="4" fill="#006d32" />
+<rect class="shard-26-3" x="625.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect x="638" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="638" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="638" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="638" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="638" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="638" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="638" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="target-26" x="638" y="184" width="11" height="11" rx="2" fill="#006d32" />
-<rect class="destroy-26" x="638" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-26" x="638" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-26-0" x="641.5" y="187.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-26-1" x="641.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-26-2" x="641.5" y="187.5" width="4" height="4" fill="#006d32" />
-<rect class="shard-26-3" x="641.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect x="654" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="638" y="184" width="11" height="11" rx="2" fill="#26a641" />
+<rect x="654" y="88" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="654" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="654" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="654" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="654" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="654" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="654" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="654" y="184" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="670" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="670" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="670" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="654" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="670" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="670" y="104" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="670" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="670" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="670" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="670" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="670" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="670" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="686" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="686" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="686" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="686" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="686" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="686" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="686" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="686" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="686" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="686" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="702" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="702" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="702" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3845,52 +3850,52 @@
 <rect x="702" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="718" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="718" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="718" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="718" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="718" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="718" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="718" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="718" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="734" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="734" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="734" y="120" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="734" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="734" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="734" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="734" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="750" y="88" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="target-28" x="750" y="104" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-28" x="750" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-28" x="750" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-28-0" x="753.5" y="107.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-28-1" x="753.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-28-2" x="753.5" y="107.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-28-3" x="753.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect x="750" y="120" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="750" y="136" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="750" y="152" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="750" y="168" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="734" y="88" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="target-28" x="734" y="104" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="destroy-28" x="734" y="104" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-28" x="734" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-28-0" x="737.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-28-1" x="737.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-28-2" x="737.5" y="107.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-28-3" x="737.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="734" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="734" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="734" y="152" width="11" height="11" rx="2" fill="#26a641" />
+<rect x="734" y="168" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="734" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="750" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="750" y="104" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="750" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="750" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="750" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="750" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="750" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="766" y="88" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="766" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="766" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="766" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="766" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="766" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="766" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="766" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="766" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="782" y="88" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="766" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="782" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="782" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="782" y="120" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="782" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="782" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="782" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="782" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="782" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="782" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="798" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="798" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="798" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="798" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="798" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="798" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="798" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="798" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="798" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="814" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="814" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="814" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3903,166 +3908,160 @@
 <rect x="830" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="830" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="830" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="830" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="830" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="830" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="846" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="846" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="846" y="120" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="846" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="846" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="846" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="846" y="104" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="846" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="846" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="846" y="152" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="846" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="846" y="184" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="862" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="862" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="862" y="120" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="862" y="136" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="862" y="152" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="862" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="862" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="862" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="862" y="136" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="862" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="862" y="168" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="862" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="878" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="878" y="104" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="878" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="878" y="120" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="878" y="136" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="878" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="878" y="136" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="878" y="152" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="878" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="878" y="184" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="894" y="88" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="894" y="104" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="894" y="120" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="894" y="136" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="894" y="152" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="894" y="168" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="894" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="878" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect x="894" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="894" y="104" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="894" y="120" width="11" height="11" rx="2" fill="#26a641" />
+<rect x="894" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-31" x="894" y="152" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="destroy-31" x="894" y="152" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-31" x="894" y="152" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-31-0" x="897.5" y="155.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-31-1" x="897.5" y="155.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-31-2" x="897.5" y="155.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-31-3" x="897.5" y="155.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-30" x="894" y="168" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="destroy-30" x="894" y="168" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-30" x="894" y="168" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-30-0" x="897.5" y="171.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-30-1" x="897.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-30-2" x="897.5" y="171.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-30-3" x="897.5" y="171.5" width="4" height="4" fill="#ffffff" />
+<rect class="target-27" x="894" y="184" width="11" height="11" rx="2" fill="#39d353" />
+<rect class="destroy-27" x="894" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-27" x="894" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-27-0" x="897.5" y="187.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-27-1" x="897.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-27-2" x="897.5" y="187.5" width="4" height="4" fill="#39d353" />
+<rect class="shard-27-3" x="897.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="910" y="88" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="910" y="104" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="910" y="120" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="910" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect class="target-31" x="910" y="152" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-31" x="910" y="152" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-31" x="910" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-31-0" x="913.5" y="155.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-31-1" x="913.5" y="155.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-31-2" x="913.5" y="155.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-31-3" x="913.5" y="155.5" width="4" height="4" fill="#ffffff" />
-<rect class="target-30" x="910" y="168" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-30" x="910" y="168" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-30" x="910" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-30-0" x="913.5" y="171.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-30-1" x="913.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-30-2" x="913.5" y="171.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-30-3" x="913.5" y="171.5" width="4" height="4" fill="#ffffff" />
-<rect class="target-27" x="910" y="184" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-27" x="910" y="184" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-27" x="910" y="184" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-27-0" x="913.5" y="187.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-27-1" x="913.5" y="187.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-27-2" x="913.5" y="187.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-27-3" x="913.5" y="187.5" width="4" height="4" fill="#ffffff" />
 
-    <circle class="impact-0" cx="131.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-1" cx="147.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-2" cx="163.5" cy="157.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-3" cx="179.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-4" cx="195.5" cy="93.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-5" cx="211.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-6" cx="227.5" cy="109.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-7" cx="243.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-8" cx="259.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-9" cx="275.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-10" cx="307.5" cy="109.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-11" cx="355.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-12" cx="371.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-13" cx="387.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-14" cx="403.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-15" cx="419.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-16" cx="435.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-17" cx="451.5" cy="125.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-18" cx="467.5" cy="157.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-19" cx="483.5" cy="189.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-20" cx="499.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-21" cx="515.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-22" cx="531.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-23" cx="547.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-24" cx="563.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-25" cx="627.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-26" cx="643.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-27" cx="915.5" cy="189.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-28" cx="755.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-29" cx="147.5" cy="125.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-30" cx="915.5" cy="173.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
-<circle class="impact-31" cx="915.5" cy="157.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+    <circle class="impact-0" cx="115.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-1" cx="131.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-2" cx="147.5" cy="157.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-3" cx="163.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-4" cx="179.5" cy="93.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-5" cx="195.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-6" cx="211.5" cy="109.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-7" cx="227.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-8" cx="243.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-9" cx="259.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-10" cx="291.5" cy="109.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-11" cx="339.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-12" cx="355.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-13" cx="371.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-14" cx="387.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-15" cx="403.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-16" cx="419.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-17" cx="435.5" cy="125.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-18" cx="451.5" cy="157.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-19" cx="467.5" cy="189.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-20" cx="483.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-21" cx="499.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-22" cx="515.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-23" cx="531.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-24" cx="547.5" cy="173.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-25" cx="611.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-26" cx="627.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
+<circle class="impact-27" cx="899.5" cy="189.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-28" cx="739.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-29" cx="131.5" cy="125.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-30" cx="899.5" cy="173.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-31" cx="899.5" cy="157.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
 
-    <rect class="bolt-0" x="130.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-1" x="146.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-2" x="162.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-3" x="178.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-4" x="194.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-5" x="210.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-6" x="226.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-7" x="242.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-8" x="253.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-8" x="253.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-8" x="263.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-8" x="263.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-9" x="274.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-10" x="306.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-11" x="354.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-12" x="370.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-13" x="386.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-14" x="402.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-15" x="418.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-16" x="434.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-17" x="445.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-17" x="445.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-17" x="455.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-17" x="455.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-18" x="466.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-19" x="477.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-19" x="477.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-19" x="487.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-19" x="487.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-20" x="498.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-21" x="509.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-21" x="509.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-21" x="519.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-21" x="519.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-22" x="530.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-23" x="546.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-24" x="562.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-25" x="626.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-26" x="642.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-27" x="909.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-27" x="909.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-27" x="919.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-27" x="919.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-28" x="749.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-28" x="749.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-28" x="759.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-28" x="759.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-29" x="141.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-29" x="141.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-29" x="151.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-29" x="151.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-30" x="909.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-30" x="909.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-30" x="919.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-30" x="919.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-31" x="909.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-31" x="909.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-31" x="919.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-31" x="919.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+    <rect class="bolt-0" x="114.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-1" x="130.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-2" x="146.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-3" x="162.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-4" x="178.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-5" x="194.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-6" x="210.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-7" x="226.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-8" x="237.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-8" x="237.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-8" x="247.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-8" x="247.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-9" x="258.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-10" x="290.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-11" x="338.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-12" x="354.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-13" x="370.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-14" x="386.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-15" x="402.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-16" x="418.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-17" x="429.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-17" x="429.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-17" x="439.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-17" x="439.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-18" x="450.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-19" x="461.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-19" x="461.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-19" x="471.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-19" x="471.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-20" x="482.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-21" x="493.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-21" x="493.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-21" x="503.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-21" x="503.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-22" x="514.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-23" x="530.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-24" x="546.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-25" x="610.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-26" x="626.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-27" x="893.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-27" x="893.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-27" x="903.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-27" x="903.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-28" x="733.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-28" x="733.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-28" x="743.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-28" x="743.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-29" x="125.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-29" x="125.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-29" x="135.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-29" x="135.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-30" x="893.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-30" x="893.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-30" x="903.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-30" x="903.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-31" x="893.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-31" x="893.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-31" x="903.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
+<rect class="bolt-31" x="903.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
 
-    <rect class="enemy-8" x="258" y="115" width="3" height="8" rx="1.5" fill="#f43f5e" />
-<rect class="enemy-27" x="914" y="195" width="3" height="8" rx="1.5" fill="#f43f5e" />
-<rect class="enemy-28" x="754" y="115" width="3" height="8" rx="1.5" fill="#f43f5e" />
-<rect class="enemy-29" x="146" y="131" width="3" height="8" rx="1.5" fill="#f43f5e" />
-<rect class="enemy-30" x="914" y="179" width="3" height="8" rx="1.5" fill="#f43f5e" />
+    <rect class="enemy-8" x="242" y="115" width="3" height="8" rx="1.5" fill="#f43f5e" />
+<rect class="enemy-27" x="898" y="195" width="3" height="8" rx="1.5" fill="#f43f5e" />
+<rect class="enemy-28" x="738" y="115" width="3" height="8" rx="1.5" fill="#f43f5e" />
+<rect class="enemy-29" x="130" y="131" width="3" height="8" rx="1.5" fill="#f43f5e" />
+<rect class="enemy-30" x="898" y="179" width="3" height="8" rx="1.5" fill="#f43f5e" />
 
-    <path class="shield-8" d="M 243.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
-<path class="shield-27" d="M 899.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
-<path class="shield-28" d="M 739.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
-<path class="shield-29" d="M 131.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
-<path class="shield-30" d="M 899.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
+    <path class="shield-8" d="M 227.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
+<path class="shield-27" d="M 883.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
+<path class="shield-28" d="M 723.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
+<path class="shield-29" d="M 115.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
+<path class="shield-30" d="M 883.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
 
 
 
@@ -4072,7 +4071,7 @@
 
 
 
-<text class="popup-8" x="259.5" y="99" text-anchor="middle">CRIT!</text>
+<text class="popup-8" x="243.5" y="99" text-anchor="middle">CRIT!</text>
 
 
 
@@ -4082,28 +4081,28 @@
 
 
 
-<text class="popup-17" x="451.5" y="115" text-anchor="middle">+100</text>
+<text class="popup-17" x="435.5" y="115" text-anchor="middle">+100</text>
 
 
-<text class="popup-19" x="483.5" y="179" text-anchor="middle">+100</text>
+<text class="popup-19" x="467.5" y="179" text-anchor="middle">+100</text>
 
 
-<text class="popup-21" x="515.5" y="99" text-anchor="middle">+100</text>
-
-
-
+<text class="popup-21" x="499.5" y="99" text-anchor="middle">+100</text>
 
 
 
-<text class="popup-27" x="915.5" y="179" text-anchor="middle">CRIT!</text>
 
-<text class="popup-28" x="755.5" y="99" text-anchor="middle">CRIT!</text>
 
-<text class="popup-29" x="147.5" y="115" text-anchor="middle">CRIT!</text>
 
-<text class="popup-30" x="915.5" y="163" text-anchor="middle">CRIT!</text>
+<text class="popup-27" x="899.5" y="179" text-anchor="middle">CRIT!</text>
 
-<text class="popup-31" x="915.5" y="147" text-anchor="middle">CRIT!</text>
+<text class="popup-28" x="739.5" y="99" text-anchor="middle">CRIT!</text>
+
+<text class="popup-29" x="131.5" y="115" text-anchor="middle">CRIT!</text>
+
+<text class="popup-30" x="899.5" y="163" text-anchor="middle">CRIT!</text>
+
+<text class="popup-31" x="899.5" y="147" text-anchor="middle">CRIT!</text>
 
 
     <g class="ship">
@@ -4154,7 +4153,7 @@
 <text class="weapon-frame-30" x="103" y="319">TWIN PLASMA</text>
 <text class="weapon-frame-31" x="103" y="319">TWIN PLASMA</text>
 </g>
-    <text class="muted small" x="260" y="319">COMMIT STREAK <tspan class="green">7D</tspan></text>
+    <text class="muted small" x="260" y="319">COMMIT STREAK <tspan class="green">8D</tspan></text>
     <text class="muted small" x="527" y="319">ENERGY</text>
     <rect x="716" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="728" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="740" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="752" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="764" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="776" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="788" y="309" width="8" height="8" rx="1" fill="#38bdf8" /><rect x="800" y="309" width="8" height="8" rx="1" fill="#30363d" /><rect x="812" y="309" width="8" height="8" rx="1" fill="#30363d" /><rect x="824" y="309" width="8" height="8" rx="1" fill="#30363d" />
     <text class="muted small" x="842" y="319">DESTROYED</text>
@@ -4192,6 +4191,6 @@
 <text class="clear-frame-30" x="970" y="319" text-anchor="end">31/32</text>
 <text class="clear-frame-31" x="970" y="319" text-anchor="end">32/32</text>
 </g>
-    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 430 // LONGEST STREAK 7D</text>
+    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 436 // LONGEST STREAK 8D</text>
   </g>
 </svg>
