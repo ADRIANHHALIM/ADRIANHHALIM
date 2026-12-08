@@ -3363,7 +3363,7 @@
 <line x1="0" y1="306" x2="1000" y2="306" />
 <line x1="0" y1="314" x2="1000" y2="314" /></g>
     <text class="cyan hud" x="28" y="29">ADRIANHHALIM // SECTOR-2026</text>
-    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">843 CONTRIBUTIONS</tspan></text>
+    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">846 CONTRIBUTIONS</tspan></text>
     <text class="score-label" x="555" y="29">SCORE</text>
 <text class="score-frame-0" x="650" y="29" text-anchor="end">00001</text>
 <text class="score-frame-1" x="650" y="29" text-anchor="end">00010</text>
@@ -3957,7 +3957,7 @@
 <rect class="shard-28-1" x="913.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect class="shard-28-2" x="913.5" y="107.5" width="4" height="4" fill="#39d353" />
 <rect class="shard-28-3" x="913.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect x="910" y="120" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="910" y="120" width="11" height="11" rx="2" fill="#006d32" />
 
     <circle class="impact-0" cx="115.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-1" cx="131.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
