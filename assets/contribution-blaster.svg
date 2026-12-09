@@ -3405,7 +3405,6 @@
 <rect x="78" y="120" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="78" y="152" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="78" y="168" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="94" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3958,6 +3957,7 @@
 <rect class="shard-28-2" x="913.5" y="107.5" width="4" height="4" fill="#39d353" />
 <rect class="shard-28-3" x="913.5" y="107.5" width="4" height="4" fill="#ffffff" />
 <rect x="910" y="120" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="910" y="136" width="11" height="11" rx="2" fill="#161b22" />
 
     <circle class="impact-0" cx="115.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-1" cx="131.5" cy="141.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
