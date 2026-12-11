@@ -35,13 +35,13 @@
   <text class="heading" x="28" y="32">ADRIANHHALIM // PUBLIC REPOSITORY TELEMETRY</text>
   <line x1="28" y1="43" x2="599" y2="43" stroke="#30363d" />
   <text class="label" x="28" y="62">YEAR COMMITS</text>
-      <text class="metric" x="28" y="91">490</text>
+      <text class="metric" x="28" y="91">507</text>
 <text class="label" x="171" y="62">TOTAL STARS</text>
       <text class="metric" x="171" y="91">0</text>
 <text class="label" x="314" y="62">PULL REQUESTS</text>
       <text class="metric" x="314" y="91">150</text>
 <text class="label" x="457" y="62">ACTIVE REPOS</text>
-      <text class="metric" x="457" y="91">12</text>
+      <text class="metric" x="457" y="91">13</text>
   <text class="label" x="28" y="119">TOP LANGUAGES // REPOSITORY SIZE</text>
   <text class="language" x="28" y="147">Jupyter Notebook</text>
         <rect class="bar-base" x="146" y="137" width="214" height="9" rx="4.5" />
@@ -55,9 +55,9 @@
 <text class="language" x="28" y="219">JavaScript</text>
         <rect class="bar-base" x="146" y="209" width="214" height="9" rx="4.5" />
         <rect class="bar bar-3" x="146" y="209" width="54" height="9" rx="4.5" fill="#f1e05a" />
-<text class="language" x="28" y="243">Python</text>
+<text class="language" x="28" y="243">HTML</text>
         <rect class="bar-base" x="146" y="233" width="214" height="9" rx="4.5" />
-        <rect class="bar bar-4" x="146" y="233" width="22" height="9" rx="4.5" fill="#3572A5" />
+        <rect class="bar bar-4" x="146" y="233" width="36" height="9" rx="4.5" fill="#e34c26" />
   <line x1="615" y1="24" x2="615" y2="252" stroke="#30363d" />
   <text class="heading" x="634" y="34">SYSTEM STATUS</text>
   <circle cx="934" cy="30" r="4" fill="#39d353" />
