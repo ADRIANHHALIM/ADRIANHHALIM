@@ -35,11 +35,11 @@
   <text class="heading" x="28" y="32">ADRIANHHALIM // PUBLIC REPOSITORY TELEMETRY</text>
   <line x1="28" y1="43" x2="599" y2="43" stroke="#30363d" />
   <text class="label" x="28" y="62">YEAR COMMITS</text>
-      <text class="metric" x="28" y="91">507</text>
+      <text class="metric" x="28" y="91">575</text>
 <text class="label" x="171" y="62">TOTAL STARS</text>
       <text class="metric" x="171" y="91">0</text>
 <text class="label" x="314" y="62">PULL REQUESTS</text>
-      <text class="metric" x="314" y="91">150</text>
+      <text class="metric" x="314" y="91">155</text>
 <text class="label" x="457" y="62">ACTIVE REPOS</text>
       <text class="metric" x="457" y="91">13</text>
   <text class="label" x="28" y="119">TOP LANGUAGES // REPOSITORY SIZE</text>
