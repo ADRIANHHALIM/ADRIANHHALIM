@@ -48,7 +48,7 @@
         <rect class="bar bar-0" x="146" y="137" width="210" height="9" rx="4.5" fill="#DA5B0B" />
 <text class="language" x="28" y="171">JavaScript</text>
         <rect class="bar-base" x="146" y="161" width="214" height="9" rx="4.5" />
-        <rect class="bar bar-1" x="146" y="161" width="126" height="9" rx="4.5" fill="#f1e05a" />
+        <rect class="bar bar-1" x="146" y="161" width="127" height="9" rx="4.5" fill="#f1e05a" />
 <text class="language" x="28" y="195">TypeScript</text>
         <rect class="bar-base" x="146" y="185" width="214" height="9" rx="4.5" />
         <rect class="bar bar-2" x="146" y="185" width="72" height="9" rx="4.5" fill="#3178c6" />
