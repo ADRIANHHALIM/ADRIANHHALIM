@@ -129,10 +129,10 @@
 
       84.375% { transform: translateX(611.5px); }
       85.063% { transform: translateX(611.5px); }
-    87.438% { transform: translateX(883.5px); }
+    87.438% { transform: translateX(627.5px); }
 
-      87.500% { transform: translateX(883.5px); }
-      88.188% { transform: translateX(883.5px); }
+      87.500% { transform: translateX(627.5px); }
+      88.188% { transform: translateX(627.5px); }
     90.563% { transform: translateX(915.5px); }
 
       90.625% { transform: translateX(915.5px); }
@@ -149,9 +149,6 @@
 100% { transform: translateX(83.5px); } }
     .ship-core { animation: recoil 32s ease-out infinite; }
     @keyframes recoil { 0%, 100% { transform: translateY(0); }
-
-        89.542% { transform: translateY(2px); }
-        89.855% { transform: translateY(0); }
 
         92.539% { transform: translateY(2px); }
         92.852% { transform: translateY(0); }
@@ -2728,8 +2725,8 @@
       .clear-frame-27 { animation: clear-frame-27 32s steps(1, end) infinite; opacity: 0; }
       @keyframes clear-frame-27 {
         0%, 86.546% { opacity: 0; }
-        86.577%, 89.542% { opacity: 1; }
-        89.574%, 100% { opacity: 0; }
+        86.577%, 88.901% { opacity: 1; }
+        88.933%, 100% { opacity: 0; }
       }
 
       .weapon-frame-27 { animation: weapon-frame-27 32s steps(1, end) infinite; opacity: 0; }
@@ -2743,76 +2740,68 @@
       @keyframes bolt-28 {
         0%, 88.313% { opacity: 0; transform: translateY(0); }
         88.313% { opacity: 1; transform: translateY(0); }
-        89.542% { opacity: 1; transform: translateY(-156px); }
-        90.042%, 100% { opacity: 0; transform: translateY(-156px); }
+        88.901% { opacity: 1; transform: translateY(-76px); }
+        89.401%, 100% { opacity: 0; transform: translateY(-76px); }
       }
       .destroy-28 { animation: destroy-28 32s steps(1, end) infinite; opacity: 0; }
       @keyframes destroy-28 {
-        0%, 89.480% { opacity: 0; }
-        89.542% { opacity: 1; }
-        89.652% { opacity: 0; }
+        0%, 88.839% { opacity: 0; }
+        88.901% { opacity: 1; }
+        89.011% { opacity: 0; }
         100% { opacity: 0; }
       }
       .target-28 { animation: target-28 32s steps(1, end) infinite; opacity: 1; }
       @keyframes target-28 {
-        0%, 89.542% { opacity: 1; }
-        89.699%, 99.688% { opacity: 0; }
+        0%, 88.901% { opacity: 1; }
+        89.058%, 99.688% { opacity: 0; }
         100% { opacity: 1; }
       }
       .crater-28 { animation: crater-28 32s linear infinite; opacity: 0; }
       @keyframes crater-28 {
-        0%, 89.542% { opacity: 0; }
-        89.699%, 99.688% { opacity: 0.25; }
+        0%, 88.901% { opacity: 0; }
+        89.058%, 99.688% { opacity: 0.25; }
         100% { opacity: 0; }
       }
 
         .shard-28-0 { animation: shard-28-0 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-0 {
-          0%, 89.542% { opacity: 0; transform: translate(0, 0); }
-          89.667% { opacity: 1; transform: translate(-12px, -12px); }
-          90.542% { opacity: 0; transform: translate(-12px, -12px); }
+          0%, 88.901% { opacity: 0; transform: translate(0, 0); }
+          89.026% { opacity: 1; transform: translate(-12px, -12px); }
+          89.901% { opacity: 0; transform: translate(-12px, -12px); }
           100% { opacity: 0; transform: translate(-12px, -12px); }
         }
 
         .shard-28-1 { animation: shard-28-1 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-1 {
-          0%, 89.542% { opacity: 0; transform: translate(0, 0); }
-          89.667% { opacity: 1; transform: translate(12px, -12px); }
-          90.542% { opacity: 0; transform: translate(12px, -12px); }
+          0%, 88.901% { opacity: 0; transform: translate(0, 0); }
+          89.026% { opacity: 1; transform: translate(12px, -12px); }
+          89.901% { opacity: 0; transform: translate(12px, -12px); }
           100% { opacity: 0; transform: translate(12px, -12px); }
         }
 
         .shard-28-2 { animation: shard-28-2 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-2 {
-          0%, 89.542% { opacity: 0; transform: translate(0, 0); }
-          89.667% { opacity: 1; transform: translate(-12px, 12px); }
-          90.542% { opacity: 0; transform: translate(-12px, 12px); }
+          0%, 88.901% { opacity: 0; transform: translate(0, 0); }
+          89.026% { opacity: 1; transform: translate(-12px, 12px); }
+          89.901% { opacity: 0; transform: translate(-12px, 12px); }
           100% { opacity: 0; transform: translate(-12px, 12px); }
         }
 
         .shard-28-3 { animation: shard-28-3 32s ease-out infinite; opacity: 0; }
         @keyframes shard-28-3 {
-          0%, 89.542% { opacity: 0; transform: translate(0, 0); }
-          89.667% { opacity: 1; transform: translate(12px, 12px); }
-          90.542% { opacity: 0; transform: translate(12px, 12px); }
+          0%, 88.901% { opacity: 0; transform: translate(0, 0); }
+          89.026% { opacity: 1; transform: translate(12px, 12px); }
+          89.901% { opacity: 0; transform: translate(12px, 12px); }
           100% { opacity: 0; transform: translate(12px, 12px); }
         }
 
       .impact-28 { animation: impact-28 32s ease-out infinite; transform-box: fill-box; transform-origin: center; opacity: 0; }
       @keyframes impact-28 {
-        0%, 89.542% { opacity: 0; transform: scale(0.2); }
-        89.667% { opacity: 1; transform: scale(1); }
-        90.636% { opacity: 0; transform: scale(2.4); }
+        0%, 88.901% { opacity: 0; transform: scale(0.2); }
+        89.026% { opacity: 1; transform: scale(1); }
+        89.995% { opacity: 0; transform: scale(2.4); }
         100% { opacity: 0; transform: scale(2.4); }
       }
-
-        .popup-28 { animation: popup-28 32s ease-out infinite; opacity: 0; }
-        @keyframes popup-28 {
-          0%, 89.542% { opacity: 0; transform: translateY(0); }
-          89.699% { opacity: 1; transform: translateY(0); }
-          91.042% { opacity: 0; transform: translateY(-12px); }
-          100% { opacity: 0; transform: translateY(-12px); }
-        }
 
       .score-frame-28 { animation: score-frame-28 32s steps(1, end) infinite; opacity: 0; }
       @keyframes score-frame-28 {
@@ -2823,8 +2812,8 @@
 
       .clear-frame-28 { animation: clear-frame-28 32s steps(1, end) infinite; opacity: 0; }
       @keyframes clear-frame-28 {
-        0%, 89.542% { opacity: 0; }
-        89.574%, 92.539% { opacity: 1; }
+        0%, 88.901% { opacity: 0; }
+        88.933%, 92.539% { opacity: 1; }
         92.571%, 100% { opacity: 0; }
       }
 
@@ -2834,22 +2823,6 @@
         87.531%, 90.625% { opacity: 1; }
         90.656%, 100% { opacity: 0; }
       }
-
-        .enemy-28 { animation: enemy-28 32s linear infinite; opacity: 0; }
-        @keyframes enemy-28 {
-          0%, 88.287% { opacity: 0; transform: translateY(0); }
-          88.319% { opacity: 1; transform: translateY(0); }
-          90.313% { opacity: 1; transform: translateY(149px); }
-          90.438%, 100% { opacity: 0; transform: translateY(149px); }
-        }
-
-        .shield-28 { animation: shield-28 32s ease-out infinite; opacity: 0; }
-        @keyframes shield-28 {
-          0%, 90.063% { opacity: 0; }
-          90.313% { opacity: 0.75; }
-          91.063% { opacity: 0; }
-          100% { opacity: 0; }
-        }
 
       .bolt-29 { animation: bolt-29 32s linear infinite; opacity: 0; }
       @keyframes bolt-29 {
@@ -3292,7 +3265,7 @@
 <line x1="0" y1="306" x2="1000" y2="306" />
 <line x1="0" y1="314" x2="1000" y2="314" /></g>
     <text class="cyan hud" x="28" y="29">ADRIANHHALIM // SECTOR-2026</text>
-    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">1272 CONTRIBUTIONS</tspan></text>
+    <text class="muted small" x="390" y="29">YEAR: <tspan class="green">1283 CONTRIBUTIONS</tspan></text>
     <text class="score-label" x="555" y="29">SCORE</text>
 <text class="score-frame-0" x="650" y="29" text-anchor="end">00009</text>
 <text class="score-frame-1" x="650" y="29" text-anchor="end">00012</text>
@@ -3322,10 +3295,10 @@
 <text class="score-frame-25" x="650" y="29" text-anchor="end">00151</text>
 <text class="score-frame-26" x="650" y="29" text-anchor="end">00166</text>
 <text class="score-frame-27" x="650" y="29" text-anchor="end">00172</text>
-<text class="score-frame-28" x="650" y="29" text-anchor="end">00214</text>
-<text class="score-frame-29" x="650" y="29" text-anchor="end">00262</text>
-<text class="score-frame-30" x="650" y="29" text-anchor="end">00323</text>
-<text class="score-frame-31" x="650" y="29" text-anchor="end">00388</text>
+<text class="score-frame-28" x="650" y="29" text-anchor="end">00176</text>
+<text class="score-frame-29" x="650" y="29" text-anchor="end">00235</text>
+<text class="score-frame-30" x="650" y="29" text-anchor="end">00296</text>
+<text class="score-frame-31" x="650" y="29" text-anchor="end">00361</text>
     <text class="muted small" x="786" y="29">STREAK <tspan class="cyan">31/31</tspan></text>
     <text class="muted small" x="955" y="29" text-anchor="end">TARGETS <tspan class="green">180</tspan></text>
     <line x1="28" y1="42" x2="972" y2="42" stroke="#30363d" />
@@ -3652,7 +3625,7 @@
 <rect x="494" y="104" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="494" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="494" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="494" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="494" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="target-23" x="494" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect class="destroy-23" x="494" y="168" width="11" height="11" rx="2" fill="#ffffff" />
 <rect class="crater-23" x="494" y="168" width="11" height="11" rx="2" fill="#161b22" />
@@ -3740,7 +3713,13 @@
 <rect x="622" y="136" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="152" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="622" y="168" width="11" height="11" rx="2" fill="#161b22" />
-<rect x="622" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="target-28" x="622" y="184" width="11" height="11" rx="2" fill="#0e4429" />
+<rect class="destroy-28" x="622" y="184" width="11" height="11" rx="2" fill="#ffffff" />
+<rect class="crater-28" x="622" y="184" width="11" height="11" rx="2" fill="#161b22" />
+<rect class="shard-28-0" x="625.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-28-1" x="625.5" y="187.5" width="4" height="4" fill="#ffffff" />
+<rect class="shard-28-2" x="625.5" y="187.5" width="4" height="4" fill="#0e4429" />
+<rect class="shard-28-3" x="625.5" y="187.5" width="4" height="4" fill="#ffffff" />
 <rect x="638" y="88" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="638" y="104" width="11" height="11" rx="2" fill="#161b22" />
 <rect x="638" y="120" width="11" height="11" rx="2" fill="#161b22" />
@@ -3766,7 +3745,7 @@
 <rect x="686" y="104" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="686" y="120" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="686" y="136" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="686" y="152" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="686" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="686" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="686" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="702" y="88" width="11" height="11" rx="2" fill="#161b22" />
@@ -3857,15 +3836,9 @@
 <rect x="862" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="862" y="152" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="862" y="168" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="862" y="184" width="11" height="11" rx="2" fill="#26a641" />
-<rect x="878" y="88" width="11" height="11" rx="2" fill="#26a641" />
-<rect class="target-28" x="878" y="104" width="11" height="11" rx="2" fill="#39d353" />
-<rect class="destroy-28" x="878" y="104" width="11" height="11" rx="2" fill="#ffffff" />
-<rect class="crater-28" x="878" y="104" width="11" height="11" rx="2" fill="#161b22" />
-<rect class="shard-28-0" x="881.5" y="107.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-28-1" x="881.5" y="107.5" width="4" height="4" fill="#ffffff" />
-<rect class="shard-28-2" x="881.5" y="107.5" width="4" height="4" fill="#39d353" />
-<rect class="shard-28-3" x="881.5" y="107.5" width="4" height="4" fill="#ffffff" />
+<rect x="862" y="184" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="878" y="88" width="11" height="11" rx="2" fill="#006d32" />
+<rect x="878" y="104" width="11" height="11" rx="2" fill="#26a641" />
 <rect x="878" y="120" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="878" y="136" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="878" y="152" width="11" height="11" rx="2" fill="#006d32" />
@@ -3874,8 +3847,8 @@
 <rect x="894" y="88" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="894" y="104" width="11" height="11" rx="2" fill="#26a641" />
 <rect x="894" y="120" width="11" height="11" rx="2" fill="#0e4429" />
-<rect x="894" y="136" width="11" height="11" rx="2" fill="#006d32" />
-<rect x="894" y="152" width="11" height="11" rx="2" fill="#26a641" />
+<rect x="894" y="136" width="11" height="11" rx="2" fill="#0e4429" />
+<rect x="894" y="152" width="11" height="11" rx="2" fill="#006d32" />
 <rect x="894" y="168" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="894" y="184" width="11" height="11" rx="2" fill="#0e4429" />
 <rect x="910" y="88" width="11" height="11" rx="2" fill="#006d32" />
@@ -3916,7 +3889,7 @@
 <circle class="impact-25" cx="579.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-26" cx="595.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-27" cx="611.5" cy="93.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
-<circle class="impact-28" cx="883.5" cy="109.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
+<circle class="impact-28" cx="627.5" cy="189.5" r="8" fill="none" stroke="#38bdf8" stroke-width="2" />
 <circle class="impact-29" cx="915.5" cy="125.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
 <circle class="impact-30" cx="851.5" cy="173.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
 <circle class="impact-31" cx="851.5" cy="157.5" r="8" fill="none" stroke="#a855f7" stroke-width="2" />
@@ -3949,10 +3922,7 @@
 <rect class="bolt-25" x="578.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
 <rect class="bolt-26" x="594.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
 <rect class="bolt-27" x="610.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-28" x="877.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-28" x="877.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
-<rect class="bolt-28" x="887.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
-<rect class="bolt-28" x="887.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
+<rect class="bolt-28" x="626.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
 <rect class="bolt-29" x="909.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
 <rect class="bolt-29" x="909.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
 <rect class="bolt-29" x="919.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
@@ -3966,13 +3936,11 @@
 <rect class="bolt-31" x="855.0" y="260" width="3" height="11" rx="1.5" fill="#38bdf8" />
 <rect class="bolt-31" x="855.8" y="260" width="1.4" height="11" rx=".7" fill="#a855f7" />
 
-    <rect class="enemy-28" x="882" y="115" width="3" height="8" rx="1.5" fill="#f43f5e" />
-<rect class="enemy-29" x="914" y="131" width="3" height="8" rx="1.5" fill="#f43f5e" />
+    <rect class="enemy-29" x="914" y="131" width="3" height="8" rx="1.5" fill="#f43f5e" />
 <rect class="enemy-30" x="850" y="179" width="3" height="8" rx="1.5" fill="#f43f5e" />
 <rect class="enemy-31" x="850" y="163" width="3" height="8" rx="1.5" fill="#f43f5e" />
 
-    <path class="shield-28" d="M 867.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
-<path class="shield-29" d="M 899.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
+    <path class="shield-29" d="M 899.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
 <path class="shield-30" d="M 835.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
 <path class="shield-31" d="M 835.5 263 l 8 -17 h 16 l 8 17 l -8 17 h -16 z" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5" />
 
@@ -4004,7 +3972,6 @@
 
 
 
-<text class="popup-28" x="883.5" y="99" text-anchor="middle">CRIT!</text>
 
 <text class="popup-29" x="915.5" y="115" text-anchor="middle">CRIT!</text>
 
@@ -4056,7 +4023,7 @@
 <text class="weapon-frame-25" x="103" y="319">LASER</text>
 <text class="weapon-frame-26" x="103" y="319">LASER</text>
 <text class="weapon-frame-27" x="103" y="319">LASER</text>
-<text class="weapon-frame-28" x="103" y="319">TWIN PLASMA</text>
+<text class="weapon-frame-28" x="103" y="319">LASER</text>
 <text class="weapon-frame-29" x="103" y="319">TWIN PLASMA</text>
 <text class="weapon-frame-30" x="103" y="319">TWIN PLASMA</text>
 <text class="weapon-frame-31" x="103" y="319">TWIN PLASMA</text>
@@ -4099,6 +4066,6 @@
 <text class="clear-frame-30" x="970" y="319" text-anchor="end">31/32</text>
 <text class="clear-frame-31" x="970" y="319" text-anchor="end">32/32</text>
 </g>
-    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 784 // LONGEST STREAK 31D</text>
+    <text class="muted" x="30" y="337" font-size="7">YEARLY COMMITS 793 // LONGEST STREAK 31D</text>
   </g>
 </svg>
